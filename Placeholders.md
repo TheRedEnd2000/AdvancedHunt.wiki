@@ -31,3 +31,16 @@
 - %advancedegghunt_collection_size% => Shows how many collections there are
 - %advancedegghunt_player_name_{ID}% => Replece {ID} with any leaderboard place to show the name of that player.
 - %advancedegghunt_player_count_{ID}% => Replece {ID} with any leaderboard place to show the count of that player.
+
+# **Placeholders for Version 3.1.0 or higher!**
+
+**Placeholders:**
+- %advancedhunt_max_eggs% => Shows the max number of eggs placed.
+- %advancedhunt_found_eggs% => Shows the number of eggs that the player has found.
+- %advancedhunt_remaining_eggs% => Shows the number of eggs that the player has not found.
+- %advancedhunt_selected_collection% => Shows the current selected collection.
+- %advancedhunt_collection_size% => Shows how many collections there are
+- %advancedhunt_player_name_{ID}% => Replece {ID} with any leaderboard place to show the name of that player.
+- %advancedhunt_player_count_{ID}% => Replece {ID} with any leaderboard place to show the count of that player.
+- %advancedhunt_player_name_{ID}_{COLLECTION}% => Replece {ID} with any leaderboard place to show the name of that player. Replace {COLLECTION} with the collection you want the leaderboard showing.
+- %advancedhunt_player_count_{ID}_{COLLECTION}% => Replece {ID} with any leaderboard place to show the count of that player. Replace {COLLECTION} with the collection you want the leaderboard showing.
