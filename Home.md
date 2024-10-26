@@ -1,6 +1,6 @@
 # Advanced Hunt Wiki
 
-[🏠 Home](./index.md) | [⚙️ Configuration](Configuration.md) | [📜 Commands](Commands.md) | [🎯 Menus](menus/index.md)
+[🏠 Home](./Home) | [⚙️ Configuration](Configuration.md) | [📜 Commands](Commands.md) | [🎯 Menus](menus/index.md)
 
 Welcome to the Advanced Hunt plugin wiki! This guide will help you understand and use all the features of this powerful treasure hunt plugin.
 
