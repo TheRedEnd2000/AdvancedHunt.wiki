@@ -1,46 +1,34 @@
-# **How to setup**
+# PlaceholderAPI Integration
 
-1. Download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) and track it in your plugins folder.
-2. Restart your server.
-3. Do /papi list and check if advancedegghunt is listed.
-4. Now you can use the following placeholders to get informations of the plugin in scoreboards etc.
-5. Example plugin -> [SimpleScore | Animated Scoreboard](https://www.spigotmc.org/resources/simplescore-animated-scoreboard.23243/)
+AdvancedHunt integrates with PlaceholderAPI to provide dynamic placeholders. Enable PlaceholderAPI integration in the config.
 
-# **Placeholders for Version 1.6 to 2.2.7!**
+## Available Placeholders
 
-**Placeholders:**
-- %advancedegghunt_max_eggs% => Shows the max number of eggs placed.
-- %advancedegghunt_found_eggs% => Shows the number of eggs that the player has found.
-- %advancedegghunt_remaining_eggs% => Shows the number of eggs that the player has not found.
-- %advancedegghunt_top_player_name% => Shows the name of the 1th place in the leaderboard.
-- advancedegghunt_top_player_count% => Shows the count of the 1th place in the leaderboard.
-- %advancedegghunt_second_player_name% => Shows the name of the 2th place in the leaderboard.
-- %advancedegghunt_second_player_count% => Shows the count of the 2th place in the leaderboard.
-- %advancedegghunt_third_player_name% => Shows the name of the 3th place in the leaderboard.
-- %advancedegghunt_third_player_count% => Shows the count of the 3th place in the leaderboard.
+| Placeholder | Description | Example |
+|-------------|-------------|----------|
+| `%advancedhunt_selected_collection%` | Currently selected collection | "Winter 2024" |
+| `%advancedhunt_collection_size%` | Total number of collections | "5" |
+| `%advancedhunt_max_treasures%` | Total treasures in current collection | "10" |
+| `%advancedhunt_found_treasures%` | Found treasures in current collection | "7" |
+| `%advancedhunt_remaining_treasures%` | Remaining treasures to find | "3" |
 
+### Leaderboard Placeholders
 
+| Placeholder | Description |
+|-------------|-------------|
+| `%advancedhunt_player_name_[position]%` | Name of player at specified position |
+| `%advancedhunt_player_count_[position]%` | Found count of player at position |
 
-# **Placeholders for Version 3.0.0 or higher!**
+Add `_[collection]` to get stats for a specific collection:
+- `%advancedhunt_player_name_1_winter2024%`
+- `%advancedhunt_player_count_1_winter2024%`
 
-**Placeholders:**
-- %advancedegghunt_max_eggs% => Shows the max number of eggs placed.
-- %advancedegghunt_found_eggs% => Shows the number of eggs that the player has found.
-- %advancedegghunt_remaining_eggs% => Shows the number of eggs that the player has not found.
-- %advancedegghunt_selected_collection% => Shows the current selected collection.
-- %advancedegghunt_collection_size% => Shows how many collections there are
-- %advancedegghunt_player_name_{ID}% => Replece {ID} with any leaderboard place to show the name of that player.
-- %advancedegghunt_player_count_{ID}% => Replece {ID} with any leaderboard place to show the count of that player.
+## Configuration
 
-# **Placeholders for Version 3.1.0 or higher!**
-
-**Placeholders:**
-- %advancedhunt_max_eggs% => Shows the max number of eggs placed.
-- %advancedhunt_found_eggs% => Shows the number of eggs that the player has found.
-- %advancedhunt_remaining_eggs% => Shows the number of eggs that the player has not found.
-- %advancedhunt_selected_collection% => Shows the current selected collection.
-- %advancedhunt_collection_size% => Shows how many collections there are
-- %advancedhunt_player_name_{ID}% => Replece {ID} with any leaderboard place to show the name of that player.
-- %advancedhunt_player_count_{ID}% => Replece {ID} with any leaderboard place to show the count of that player.
-- %advancedhunt_player_name_{ID}_{COLLECTION}% => Replece {ID} with any leaderboard place to show the name of that player. Replace {COLLECTION} with the collection you want the leaderboard showing.
-- %advancedhunt_player_count_{ID}_{COLLECTION}% => Replece {ID} with any leaderboard place to show the count of that player. Replace {COLLECTION} with the collection you want the leaderboard showing.
+Default placeholder values when data is unavailable:
+```yaml
+PlaceholderAPI:
+  collection: 'N/A'  # When collection is null
+  name: 'N/A'        # When player name is null  
+  count: '-1'        # When count is null
+```
