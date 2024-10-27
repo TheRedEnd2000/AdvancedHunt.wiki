@@ -41,7 +41,7 @@ Each item entry shows:
 - Keep item IDs for reference when setting rewards
 
 ## Navigation
-- [Back to Menu Overview](index.md)
-- [Collection Settings](collection.md)
-- [Configure Rewards](rewards.md)
-- [Progress View](progress.md)
+- [Back to Menu Overview](index)
+- [Collection Settings](collection)
+- [Configure Rewards](rewards)
+- [Progress View](progress)

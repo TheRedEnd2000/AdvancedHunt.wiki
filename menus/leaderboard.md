@@ -31,7 +31,7 @@ Use `/advancedhunt leaderboard` to open the menu.
 
 
 ## Navigation
-- [Back to Menu Overview](index.md)
-- [Progress View](progress.md)
-- [Collection Settings](collection.md)
-- [Hint Menu](hint.md)
+- [Back to Menu Overview](index)
+- [Progress View](progress)
+- [Collection Settings](collection)
+- [Hint Menu](hint)

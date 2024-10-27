@@ -64,7 +64,7 @@ Access through the Collection Editor by clicking the reset times option.
 - Coordinate with server schedule
 
 ## Navigation
-- [Back to Menu Overview](index.md)
-- [Collection Settings](collection.md)
-- [Configure Requirements](requirements.md)
-- [Settings Menu](settings.md)
+- [Back to Menu Overview](index)
+- [Collection Settings](collection)
+- [Configure Requirements](requirements)
+- [Settings Menu](settings)

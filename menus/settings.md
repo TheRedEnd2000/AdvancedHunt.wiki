@@ -43,7 +43,7 @@ Use `/advancedhunt settings` to open the menu.
 - Balance hint cooldowns for difficulty
 
 ## Navigation
-- [Back to Menu Overview](index.md)
-- [Collection Settings](collection.md)
-- [Reset Settings](reset.md)
-- [Configure Requirements](requirements.md)
+- [Back to Menu Overview](index)
+- [Collection Settings](collection)
+- [Reset Settings](reset)
+- [Configure Requirements](requirements)

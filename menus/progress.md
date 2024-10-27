@@ -33,7 +33,7 @@ Each found item shows:
 - Collection-specific stats
 
 ## Navigation
-- [Back to Menu Overview](index.md)
-- [View Leaderboards](leaderboard.md)
-- [Get Hints](hint.md)
-- [Collection Settings](collection.md)
+- [Back to Menu Overview](index)
+- [View Leaderboards](leaderboard)
+- [Get Hints](hint)
+- [Collection Settings](collection)

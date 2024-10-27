@@ -1,6 +1,6 @@
 # Advanced Hunt Wiki
 
-[🏠 Home](./Home) | [⚙️ Configuration](Configuration.md) | [📜 Commands](Commands.md) | [🎯 Menus](menus/index.md)
+[🏠 Home](./Home) | [⚙️ Configuration](Configuration) | [📜 Commands](Commands) | [🎯 Menus](menus/index)
 
 Welcome to the Advanced Hunt plugin wiki! This guide will help you understand and use all the features of this powerful treasure hunt plugin.
 
@@ -33,21 +33,21 @@ Advanced Hunt allows you to create engaging treasure hunts by placing collectibl
 ## Documentation
 
 ### Core Systems
-- [Configuration Guide](Configuration.md)
-- [Commands Reference](Commands.md)
-- [PlaceholderAPI Integration](Placeholders.md)
+- [Configuration Guide](Configuration)
+- [Commands Reference](Commands)
+- [PlaceholderAPI Integration](Placeholders)
 
 ### Menu System
-- [Menu Overview](menus/index.md)
-- [Collection Management](menus/collection.md)
-- [Item List](menus/list.md)
-- [Progress Tracking](menus/progress.md)
-- [Requirements System](menus/requirements.md)
-- [Rewards Configuration](menus/rewards.md)
-- [Settings Panel](menus/settings.md)
-- [Reset Controls](menus/reset.md)
-- [Hint System](menus/hint.md)
-- [Leaderboards](menus/leaderboard.md)
+- [Menu Overview](menus/index)
+- [Collection Management](menus/collection)
+- [Item List](menus/list)
+- [Progress Tracking](menus/progress)
+- [Requirements System](menus/requirements)
+- [Rewards Configuration](menus/rewards)
+- [Settings Panel](menus/settings)
+- [Reset Controls](menus/reset)
+- [Hint System](menus/hint)
+- [Leaderboards](menus/leaderboard)
 
 ## Version Compatibility
 

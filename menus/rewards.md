@@ -58,7 +58,7 @@ Access through the Collection Editor or Item List menu by selecting an item to e
 - %PREFIX% - Plugin prefix
 
 ## Navigation
-- [Back to Menu Overview](index.md)
-- [Collection Settings](collection.md)
-- [Configure Requirements](requirements.md)
-- [Item List](list.md)
+- [Back to Menu Overview](index)
+- [Collection Settings](collection)
+- [Configure Requirements](requirements)
+- [Item List](list)
