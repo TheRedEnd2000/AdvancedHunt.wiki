@@ -11,6 +11,7 @@ Default commands: `/treasurehunt`, `/treasures`, `/advancedhunt`, `/aeh`, `/east
 | `/treasurehunt help` | `AdvancedHunt.command.help` | Show help messages and command list |
 | `/treasurehunt progress` | `AdvancedHunt.command.progress` | View your treasure hunting progress |
 | `/treasurehunt hint` | `AdvancedHunt.command.hint` | Open hint menu to find treasures easier |
+| `/treasurehunt leaderboard` | `AdvancedHunt.command.leaderboard` | View all the leaderboards of all the collections |
 
 ## Admin Commands
 
