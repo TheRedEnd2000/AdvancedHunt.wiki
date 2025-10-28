@@ -4,6 +4,7 @@
 - [🏠 Home](Home)
 - [⚙️ Configuration](Configuration)
 - [📜 Commands](Commands)
+- [🔑 Permissions](Permissions)
 - [🔄 Placeholders](Placeholders)
 
 ## Menu System
