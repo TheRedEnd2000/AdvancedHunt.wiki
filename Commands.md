@@ -1,57 +1,45 @@
-# Commands
+# ⚙️ Commands
 
+All available commands and their functions are listed here.  
 All commands can be customized in the config.yml file. The first command listed will be the main command.
 Default commands: `/treasurehunt`, `/treasures`, `/advancedhunt`, `/aeh`, `/easter`
 
-## Player Commands
+> 🧭 **Note:**  
+> For permissions that control access to these commands, see the [Permissions page](https://github.com/TheRedEnd2000/AdvancedHunt/wiki/Permissions).
 
-| Command | Permission | Description |
-|---------|------------|-------------|
-| `/treasurehunt collection` | `AdvancedHunt.command.collection` | Switch between and edit collections |
-| `/treasurehunt help` | `AdvancedHunt.command.help` | Show help messages and command list |
-| `/treasurehunt progress` | `AdvancedHunt.command.progress` | View your treasure hunting progress |
-| `/treasurehunt hint` | `AdvancedHunt.command.hint` | Open hint menu to find treasures easier |
-| `/treasurehunt leaderboard` | `AdvancedHunt.command.leaderboard` | View all the leaderboards of all the collections |
+---
 
-## Admin Commands
+## 🧭 Available Commands
 
-| Command | Permission | Description |
-|---------|------------|-------------|
-| `/treasurehunt place` | `AdvancedHunt.command.place` | Enter place mode to add/remove treasures |
-| `/treasurehunt list` | `AdvancedHunt.command.list` | List all placed treasures |
-| `/treasurehunt show` | `AdvancedHunt.command.show` | Show glowing armor stands at treasure locations |
-| `/treasurehunt reload` | `AdvancedHunt.command.reload` | Reload plugin configuration |
-| `/treasurehunt settings` | `AdvancedHunt.command.settings` | Configure plugin settings |
-| `/treasurehunt reset [player\|all] [collection\|all]` | `AdvancedHunt.command.reset` | Reset found treasures |
-| `/treasurehunt import` | `AdvancedHunt.command.import` | Import custom player head textures |
+### 👤 Player Commands
 
-## Permission Groups
+| Command | Description |
+|----------|--------------|
+| `/treasurehunt collection` | Switch between or edit treasure collections |
+| `/treasurehunt help` | Display a list of available commands |
+| `/treasurehunt progress` | View your treasure hunting progress |
+| `/treasurehunt hint` | Open the hint menu for finding treasures |
+| `/treasurehunt leaderboard` | View the leaderboards of all collections |
 
-### Admin Group
-Permission: `AdvancedHunt.group.admin`
-- Includes all admin permissions
-- Includes default group permissions
-- Default: op
+---
 
-### Default Group  
-Permission: `AdvancedHunt.group.default`
-- Basic player permissions
-- Default: true
+### 🛠️ Admin Commands
 
-## Permission Summary
+| Command | Description |
+|----------|--------------|
+| `/treasurehunt place` | Enter place mode to add or remove treasures |
+| `/treasurehunt list` | List all placed treasures in the current world |
+| `/treasurehunt show` | Show glowing armor stands at treasure locations |
+| `/treasurehunt reload` | Reload the plugin configuration |
+| `/treasurehunt settings` | Open the settings configuration GUI |
+| `/treasurehunt reset [player\|all] [collection\|all]` | Reset treasure progress |
+| `/treasurehunt import` | Import custom player head textures |
 
-| Feature | Required Permission | Default |
-|---------|-------------------|---------|
-| Basic Finding | `AdvancedHunt.FindTreasures` | true |
-| Break Treasures | `AdvancedHunt.BreakTreasure` | op |
-| Place Treasures | `AdvancedHunt.PlaceTreasure` | op |
-| Bypass Cooldowns | `AdvancedHunt.IgnoreCooldown` | op |
-| Switch Collections | `AdvancedHunt.ChangeCollections` | true |
-| Create Collections | `AdvancedHunt.CreateCollection` | op |
-| Configure Rewards | `AdvancedHunt.OpenRewards` | op |
+---
 
-## Command Aliases
-All commands can be used with these prefixes:
+### 🔄 Command Aliases
+
+All commands can be used with the following prefixes:
 ```
 /treasurehunt
 /treasures
@@ -59,3 +47,4 @@ All commands can be used with these prefixes:
 /aeh
 /easter
 ```
+
