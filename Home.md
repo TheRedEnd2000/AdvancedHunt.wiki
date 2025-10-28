@@ -74,7 +74,7 @@ Advanced Hunt allows you to create engaging treasure hunts by placing collectibl
 
 ## 🔧 Minecraft Version Compatibility
 > 🧭 **Note:**  
-> Applys for the latest version of the plugin
+> Applys for the latest version of the plugin.
 
 | Version Range | Support Level | Notes |
 |--------------|---------------|--------|
