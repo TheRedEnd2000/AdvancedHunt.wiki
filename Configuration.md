@@ -19,8 +19,6 @@ prefix: '&f[&eAdvancedHunt&f] &r' # Plugin prefix
 Settings:
   SoundVolume: 3                    # Sound volume (0-15)
   Updater: true                     # Check for updates
-  PlayerFoundOneEggRewards: true    # Single treasure rewards
-  PlayerFoundAllEggsReward: true    # All treasures rewards
   ShowCoordinatesWhenEggFoundInProgressInventory: false
   ShowFireworkAfterEggFound: true   # 🎆 Celebration effect
   ArmorstandGlow: 10               # ✨ Glow duration in seconds
