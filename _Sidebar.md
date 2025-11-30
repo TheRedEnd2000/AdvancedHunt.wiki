@@ -8,7 +8,7 @@
 - [🔄 Placeholders](Placeholders)
 
 ## Menu System
-- [📋 Menu Overview](menus/index)
+- [📋 Menu Overview](Menu-Overview)
 - [📦 Collection Management](menus/collection)
 - [📝 Item List](menus/list)
 - [📊 Progress Tracking](menus/progress)
