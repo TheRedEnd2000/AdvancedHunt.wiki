@@ -9,7 +9,7 @@
 
 ## Menu System
 - [📋 Menu Overview](Menu-Overview)
-- [📦 Collection Management](menus/collection)
+- [📦 Collections](menus/collection)
 - [📝 Item List](menus/list)
 - [📊 Progress Tracking](menus/progress)
 - [⏰ Requirements System](menus/requirements)
