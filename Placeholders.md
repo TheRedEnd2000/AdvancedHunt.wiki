@@ -1,4 +1,4 @@
-# 🧩 PlaceholderAPI Integration
+# 🧩 PlaceholderAPI Integration (v4.0.0)
 
 **AdvancedHunt** integrates seamlessly with **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**  
 to provide dynamic, real-time placeholders for scoreboards, menus, and other supported plugins.
