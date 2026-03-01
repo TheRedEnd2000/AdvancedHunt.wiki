@@ -1,4 +1,4 @@
-# ⚙️ Commands
+# ⚙️ Commands (v4.0.0)
 
 All available commands and their functions are listed here.  
 All commands can be customized in the config.yml file. The first command listed will be the main command.
