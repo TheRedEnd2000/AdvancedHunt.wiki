@@ -1,4 +1,4 @@
-# 🎯 AdvancedHunt Configuration Guide
+# 🎯 AdvancedHunt Configuration Guide (v4.0.0)
 
 > Complete reference for configuring AdvancedHunt treasure hunt plugin
 
