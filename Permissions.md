@@ -13,14 +13,21 @@ They allow server owners to customize access for players, admins, and developers
 
 ---
 ## 🛠️ Admin Permissions
-| 🔐 Permission | 🧾 Description |
-|----------------|----------------|
-| `advancedhunt.admin.collection.create` | Create new collections |
-| `advancedhunt.admin.collection.rename` | Rename collections |
-| `advancedhunt.admin.rewards` | View and edit treasure rewards |
-| `advancedhunt.admin.teleport` | Teleport to treasures |
-| `advancedhunt.admin.view_finders` | View who found a treasure |
-| `advancedhunt.collection.info` | View collection information and UUID |
+| ⚙️ Command | 🔐 Permission | 🧾 Description |
+|-------------|----------------|----------------|
+| `/treasurehunt reload` | `advancedhunt.admin.reload` | Reload plugin configuration |
+| `/treasurehunt show` | `advancedhunt.admin.show` | Show glowing treasure armor stands via hologram |
+| `/treasurehunt place` | `advancedhunt.admin.place` | Enter place mode to add/remove treasures |
+| `/treasurehunt list` | `advancedhunt.list` | List all placed treasures/collections |
+| `/treasurehunt reset` | `advancedhunt.admin.reset` | Reset found treasures for a player or all |
+| `/treasurehunt settings` (Collection Editor) | `advancedhunt.admin.collection.editor` | Open the collection editor GUI |
+| `/treasurehunt import` (Place Items) | `advancedhunt.admin.place_items` | Manage place items |
+| — | `advancedhunt.admin.collection.create` | Create new collections |
+| — | `advancedhunt.admin.collection.rename` | Rename collections |
+| — | `advancedhunt.admin.rewards` | View and edit treasure rewards |
+| — | `advancedhunt.admin.teleport` | Teleport to treasures |
+| — | `advancedhunt.admin.view_finders` | View who found a treasure |
+| — | `advancedhunt.collection.info` | View collection information and UUID |
 
 ---
 ## 🧩 Permission Groups
