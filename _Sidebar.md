@@ -14,7 +14,6 @@
 - [📊 Progress Tracking](menus/progress)
 - [⏰ Requirements System](menus/requirements)
 - [🎁 Rewards Configuration](menus/rewards)
-- [⚙️ Settings Panel](menus/settings)
 - [🔄 Reset Controls](menus/reset)
 - [💡 Hint System](menus/hint)
 - [🏆 Leaderboards](menus/leaderboard)
