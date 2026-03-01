@@ -52,7 +52,7 @@ They allow server owners to customize access for players, admins, and developers
 | View Leaderboard | `advancedhunt.leaderboard` | ✅ true |
 | View Progress | `advancedhunt.progress` | ✅ true |
 | Request Hints | `advancedhunt.hint` | ✅ true |
-| List Collections | `advancedhunt.list` | 🔒 op |
+| List Treasures | `advancedhunt.list` | 🔒 op |
 | View Collection Info | `advancedhunt.collection.info` | 🔒 op |
 | Place Treasures | `advancedhunt.admin.place` | 🔒 op |
 | Manage Place Items | `advancedhunt.admin.place_items` | 🔒 op |
