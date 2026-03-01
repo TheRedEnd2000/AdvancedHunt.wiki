@@ -1,4 +1,4 @@
-# 🛡️ Permissions
+# 🛡️ Permissions (v4.0.0)
 Permissions control who can access certain commands and features in **AdvancedHunt**.  
 They allow server owners to customize access for players, admins, and developers.
 
