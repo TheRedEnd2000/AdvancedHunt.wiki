@@ -1,4 +1,4 @@
-# 📝 Item List (v4.0.0)
+# 📝 Item List
 
 > View and manage all placed treasures with coordinates and finder info.
 
