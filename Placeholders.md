@@ -1,4 +1,4 @@
-# 🔄 Placeholders (v4.0.0)
+# 🔄 Placeholders
 
 > PlaceholderAPI integration for scoreboards, chat, holograms, and more.
 
