@@ -1,4 +1,4 @@
-# ⏰ Requirements (v4.0.0)
+# ⏰ Requirements
 
 > Time-based conditions that control when a collection is active and visible.
 
