@@ -1,4 +1,4 @@
-# ⚙️ Configuration (v4.0.0)
+# ⚙️ Configuration
 
 > Complete reference for `config.yml`
 
