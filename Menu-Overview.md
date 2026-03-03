@@ -1,4 +1,4 @@
-# 📋 Menu Overview (v4.0.0)
+# 📋 Menu Overview
 
 > All in-game GUI menus and how to access them.
 
