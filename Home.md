@@ -8,7 +8,7 @@
 
 ## 🌟 Overview
 
-**AdvancedHunt** (v4.0.0) lets you create customizable treasure hunts on your Minecraft server.  
+**AdvancedHunt** lets you create customizable treasure hunts on your Minecraft server.  
 Players explore the world, collect hidden treasures, earn rewards, and compete on leaderboards.
 
 ---
