@@ -12,9 +12,9 @@ Requirements let you define **when** a collection is active.
 If the requirements are **not met**, the collection's treasures become invisible to players (client-side).
 
 This is perfect for:
-- 🐣 Easter egg hunts (active April 1–20)
-- 🎄 Christmas hunts (active December 1–26)
-- 🎃 Halloween hunts (active October 25–31)
+- 🐣 Easter egg hunts (active April)
+- 🎄 Christmas hunts (active December)
+- 🎃 Halloween hunts (active October)
 - Weekend-only events
 - Time-of-day restricted hunts
 
