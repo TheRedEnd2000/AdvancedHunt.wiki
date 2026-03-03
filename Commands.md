@@ -1,48 +1,15 @@
-# ⚙️ Commands (v4.0.0)
+# 📜 Commands (v4.0.0)
 
-All available commands and their functions are listed here.  
-All commands can be customized in the config.yml file. The first command listed will be the main command.
-Default commands: `/advancedhunt`, `/ah`, `/ahunt`, `/treasure`, `/treasures`
+> All available commands. See [Permissions](Permissions) for required permission nodes.
 
-> 🧭 **Note:**  
-> For permissions that control access to these commands, see the [Permissions page](https://github.com/TheRedEnd2000/AdvancedHunt/wiki/Permissions).
+[🏠 Home](Home) | [🔑 Permissions](Permissions) | [⚙️ Configuration](Configuration)
 
 ---
 
-## 🧭 Available Commands
+## 🔤 Command Aliases
 
-### 👤 Player Commands
+All commands work with any of these prefixes:
 
-| Command | Description |
-|----------|--------------|
-| `/advancedhunt help` | Display a list of available commands |
-| `/advancedhunt progress [collection]` | View your treasure hunting progress |
-| `/advancedhunt hint` | Open the hint menu for finding treasures |
-| `/advancedhunt leaderboard [collection]` | View the leaderboards of all collections |
-
----
-
-### 🛠️ Admin Commands
-
-| Command | Description |
-|----------|--------------|
-| `/advancedhunt place [collection]` | Enter place mode to add or remove treasures |
-| `/advancedhunt list [collection]` | List all placed treasures in the current world |
-| `/advancedhunt show [raduis] [seconds]` | Show glowing armor stands at treasure locations |
-| `/advancedhunt reload` | Reload the plugin configuration |
-| `/advancedhunt reset [player\|all] [collection\|all]` | Reset treasure progress |
-| `/advancedhunt bypass [state]` | Enable/Disable hiding of disabled treasure collections |
-| `/advancedhunt rewards` | Opens the rewards menu when looking at a treasure |
-| `/advancedhunt placeitems` | Opens the place items menu for saving treasure blocks |
-| `/advancedhunt collection <rename\|delete\|create\|edit\|info>` | Configure and view collection data |
-| `/advancedhunt migrate <mysql\|sqlite\|yaml> <--force\|--purge>` | Migrate your current data system to another |
-
-
----
-
-### 🔄 Command Aliases
-
-All commands can be used with the following prefixes:
 ```
 /advancedhunt
 /ah
@@ -51,3 +18,79 @@ All commands can be used with the following prefixes:
 /treasures
 ```
 
+The primary command and aliases are configured in `config.yml` under `command.name`.  
+The **first** value is the primary command. Changes require a server restart.
+
+---
+
+## 👤 Player Commands
+
+| Command | Description | Permission |
+|---|---|---|
+| `/ah help` | Show available commands | `advancedhunt.help` |
+| `/ah progress [collection]` | View your treasure hunting progress | `advancedhunt.progress` |
+| `/ah hint` | Open the hint menu | `advancedhunt.hint` |
+| `/ah leaderboard [collection]` | View leaderboard | `advancedhunt.leaderboard` |
+
+---
+
+## 🛠️ Admin Commands
+
+| Command | Description | Permission |
+|---|---|---|
+| `/ah place [collection]` | Enter place mode to add/remove treasures | `advancedhunt.admin.place` |
+| `/ah list [collection]` | List all placed treasures in the current world | `advancedhunt.list` |
+| `/ah show [radius] [seconds]` | Show glowing armor stands at treasure locations | `advancedhunt.admin.show` |
+| `/ah reload` | Reload the plugin configuration | `advancedhunt.admin.reload` |
+| `/ah reset <player\|all> <collection\|all>` | Reset treasure progress | `advancedhunt.admin.reset` |
+| `/ah bypass [state]` | Toggle visibility of disabled collections | `advancedhunt.treasure.bypass` |
+| `/ah rewards` | Open the rewards menu *(look at a treasure first)* | `advancedhunt.admin.rewards` |
+| `/ah placeitems` | Open the place items menu | `advancedhunt.admin.place_items` |
+| `/ah collection <create\|rename\|delete\|edit\|info>` | Manage collections | see [Permissions](Permissions) |
+| `/ah migrate <mysql\|sqlite\|yaml> <--force\|--purge>` | Migrate data to another storage backend | `advancedhunt.admin` |
+
+---
+
+## 📝 Command Details
+
+### `/ah place [collection]`
+Enters **place mode**. While in place mode:
+- Right-click a block to mark it as a treasure for the specified collection
+- Right-click an already placed treasure to remove it
+- Your inventory is saved and restored when you exit place mode
+- Exit place mode by running `/ah place` again
+
+### `/ah reset`
+```
+/ah reset <player|all> <collection|all>
+```
+Examples:
+- `/ah reset all all` — wipe all progress for all players and all collections
+- `/ah reset Steve easter` — reset Steve's progress in the `easter` collection
+- `/ah reset all christmas` — reset all players in the `christmas` collection
+
+### `/ah show [radius] [seconds]`
+Temporarily shows glowing armor stands at treasure locations within `radius` blocks.  
+Useful for debugging placement. Default radius and duration defined in config.
+
+### `/ah bypass [state]`
+Toggles whether inactive (requirements not met) collections are visible to you as an admin.  
+Useful for testing seasonal collections before they go live.
+
+### `/ah collection`
+| Subcommand | Description | Permission |
+|---|---|---|
+| `create <n>` | Create a new collection | `advancedhunt.admin.collection.create` |
+| `rename <old> <new>` | Rename an existing collection | `advancedhunt.admin.collection.rename` |
+| `delete <n>` | Delete a collection and all its data | `advancedhunt.admin` |
+| `edit <n>` | Open the collection editor GUI | `advancedhunt.admin.collection.editor` |
+| `info <n>` | View UUID and details of a collection | `advancedhunt.collection.info` |
+
+### `/ah migrate`
+Migrates your current data to another storage backend.  
+The **target** database is configured in `config.yml` under `migration.target`.
+
+| Flag | Description |
+|---|---|
+| `--force` | Overwrite existing data in the target |
+| `--purge` | Delete all data from the source after migration |

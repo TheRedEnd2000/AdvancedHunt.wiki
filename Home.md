@@ -1,98 +1,107 @@
-# 🎮 Advanced Hunt Wiki
+# 🥚 AdvancedHunt Wiki
 
-[🏠 Home](https://github.com/TheRedEnd2000/AdvancedHunt/wiki/Home) | [⚙️ Configuration](https://github.com/TheRedEnd2000/AdvancedHunt/wiki/Configuration) | [📜 Commands](https://github.com/TheRedEnd2000/AdvancedHunt/wiki/Commands) | [🎯 Menus](https://github.com/TheRedEnd2000/AdvancedHunt/wiki/Menus)
+> Create engaging treasure hunts with customizable collections, rewards, and requirements!
 
----
-
-Welcome to the **Advanced Hunt** plugin wiki! This guide will help you understand and use all the features of this powerful treasure hunt plugin.
+[🏠 Home](Home) | [⚙️ Configuration](Configuration) | [📜 Commands](Commands) | [🔑 Permissions](Permissions) | [🔄 Placeholders](Placeholders) | [📦 Collections](Collections) | [📋 Menus](Menu-Overview)
 
 ---
 
 ## 🌟 Overview
 
-Advanced Hunt allows you to create engaging treasure hunts by placing collectible items around your world. Features include:
+**AdvancedHunt** (v4.0.0) lets you create customizable treasure hunts on your Minecraft server.  
+Players explore the world, collect hidden treasures, earn rewards, and compete on leaderboards.
 
-- 📦 Multiple independent collections
-- ⏰ Flexible requirements system
-- 🎁 Customizable rewards
-- 🌍 Global and per-player rewards
-- 🏆 Built-in leaderboards
-- 📊 Progress tracking
+---
+
+## 📋 Requirements
+
+| Dependency | Required | Notes |
+|---|---|---|
+| [NBT-API](https://modrinth.com/plugin/nbtapi) | ✅ Yes | Required for treasure block handling |
+| [PacketEvents](https://modrinth.com/plugin/packetevents) | ✅ Yes | Required since v4.0.0 |
+| [PlaceholderAPI](https://modrinth.com/plugin/placeholderapi) | ❌ Optional | Enables placeholders in scoreboards etc. |
 
 ---
 
 ## 🚀 Quick Start
 
-1. **Dependencys**: `Install` [NBT-API](https://modrinth.com/plugin/nbtapi) `and` [Packetevents](https://modrinth.com/plugin/packetevents)
-2. **Server**: `Put the plugins into your plugins folder and restart the server`
-3. **Create a collection**: `/advancedhunt collection`
-4. **Place items**: `/advancedhunt place` 
-5. **Configure requirements**: `/advancedhunt collection edit <collection>`
-6. **Set up rewards**: `Shift-Rightclick a treasure`
-7. **Let players explore and find items!**
+1. Drop `NBT-API.jar`, `PacketEvents.jar` and `AdvancedHunt.jar` into your `/plugins` folder
+2. Restart the server
+3. Create your first collection: `/ah collection create <name>`
+4. Enter place mode: `/ah place <name>`
+5. Right-click any block to mark it as a treasure
+6. Exit place mode and configure rewards: `/ah rewards` (while looking at a treasure)
+7. Let players explore and find treasures!
 
 ---
 
-## 💡 Core Concepts
+## ✨ Features
 
-- **Collections**: Groups of items that can be managed independently
-- **Requirements**: Time-based conditions for when items can be found
-- **Rewards**: Commands executed when players find items
-- **Progress**: Track individual and global completion
+- 📦 Multiple independent collections
+- ⏰ Flexible time-based requirements (seasonal events, date ranges)
+- 🎁 Customizable reward commands with rarity system
+- 📊 Per-player progress tracking
+- 🏆 Built-in leaderboards per collection
+- 💡 Hint system with interactive minigames (Reaction, Memory/Simon Says)
+- ✨ Configurable particle effects per treasure state
+- 🔊 Fully configurable sounds for every action
+- 🎆 Fireworks on treasure find
+- 🌍 Multi-language support (EN, DE, FR, VN, BN, ZH)
+- 💾 MySQL, SQLite, YAML storage
+- 🔌 PlaceholderAPI integration
+- 🎨 Hex color support in messages
+- 👁️ Client-side hiding when collection is disabled
+
+---
+
+## 🔧 Version Compatibility
+
+| Minecraft Version | Support |
+|---|---|
+| 1.14.4 – 1.21.x | ✅ Full support |
+| 1.13 – 1.14.3 | ⚠️ Partial (water protection unavailable) |
+| 1.9.4 – 1.12.2 | ℹ️ Legacy, limited functionality |
+
+---
+
+## 🌍 Supported Languages
+
+| Code | Language |
+|---|---|
+| `en` | English (default) |
+| `de` | German |
+| `fr` | French |
+| `vn` | Vietnamese |
+| `bn` | Bangla |
+| `zh` | Simplified Chinese |
 
 ---
 
 ## 📚 Documentation
 
-### 🔧 Core Systems
-- [Configuration Guide](Configuration)
-- [Commands Reference](Commands)
-- [PlaceholderAPI Integration](Placeholders)
+### Core
+- [⚙️ Configuration](Configuration) — Full config.yml reference
+- [📜 Commands](Commands) — All player & admin commands
+- [🔑 Permissions](Permissions) — All permission nodes
+- [🔄 Placeholders](Placeholders) — PlaceholderAPI integration
 
-### 🎨 Menu System
-- [Menu Overview](menus/index)
-- [Collection Management](menus/collection)
-- [Item List](menus/list)
-- [Progress Tracking](menus/progress)
-- [Requirements System](menus/requirements)
-- [Rewards Configuration](menus/rewards)
-- [Settings Panel](menus/settings)
-- [Reset Controls](menus/reset)
-- [Hint System](menus/hint)
-- [Leaderboards](menus/leaderboard)
+### Collections & Features
+- [📦 Collections](Collections) — Create and manage collections
+- [⏰ Requirements](requirements) — Time-based conditions
+- [🎁 Rewards](rewards) — Reward command system
+- [🔃 Reset](reset) — Manual & scheduled resets
 
----
-
-## ✅ Plugin Version Compatibility
-
-| Minecraft Version | Plugin Version | Status |
-|------------------|----------------|---------|
-| 1.21.x | 3.0.0+ | ✅ Full Support |
-| 1.20.x | 2.0.0+ | ✅ Full Support |
-| 1.19.x | 1.9.0+ | ✅ Full Support |
-| 1.18.x | 1.8.0+ | ✅ Full Support |
-| 1.17.x | 1.7.0+ | ⚠️ Limited Support |
-| 1.16.x | 1.6.0+ | ⚠️ Limited Support |
-| < 1.16 | < 1.6.0 | ❌ Not Supported |
-
-## 🔧 Minecraft Version Compatibility
-> 🧭 **Note:**  
-> Applys for the latest version of the plugin.
-
-| Version Range | Support Level | Notes |
-|--------------|---------------|--------|
-| 1.9.2-1.21.x | ✅ Full | All features supported |
-| 1.8.8-1.9.2 | ℹ️ Legacy | Limited functionality |
+### Menus
+- [📋 Menu Overview](Menu-Overview) — All GUI menus
+- [📊 Progress](progress) — Progress tracking menu
+- [💡 Hints](hint) — Hint system & minigames
+- [🏆 Leaderboard](leaderboard) — Leaderboard menu
+- [📝 Item List](list) — Placed treasure list
 
 ---
 
-## 🆘 Need Help?
+## 🆘 Support
 
-- 💬 Use `/advancedhunt help` for command list
-- 📖 Check menu information pages
-- 💭 Join our Discord for support
-- 🐛 Report bugs on Discord
-
----
-
-*Happy treasure hunting! 🗺️✨*
+- 💬 Join the [Discord](https://discord.gg/7x2fzYKucZ) for help & bug reports
+- 🐛 **Do NOT report bugs as reviews on SpigotMC**
+- 📖 Check this wiki first before asking

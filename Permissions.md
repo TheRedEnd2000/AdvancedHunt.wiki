@@ -1,74 +1,77 @@
-# 🛡️ Permissions (v4.0.0)
-Permissions control who can access certain commands and features in **AdvancedHunt**.  
-They allow server owners to customize access for players, admins, and developers.
+# 🔑 Permissions (v4.0.0)
+
+> All permission nodes for AdvancedHunt.
+
+[🏠 Home](Home) | [📜 Commands](Commands)
 
 ---
-## 👥 Player Permissions
-| 🧩 Command | 🧷 Permission | 📘 Description |
-|------------|---------------|----------------|
-| `/treasurehunt help` | `advancedhunt.help` | Display help and command overview |
-| `/treasurehunt leaderboard` | `advancedhunt.leaderboard` | View leaderboards of all collections |
-| `/treasurehunt progress` | `advancedhunt.progress` | View your treasure hunting progress |
-| `/treasurehunt hint` | `advancedhunt.hint` | Open the hint menu for clues |
+
+## 👤 Player Permissions
+
+These are granted to all players by default (`default: true`).
+
+| Permission | Description |
+|---|---|
+| `advancedhunt.help` | Use `/ah help` |
+| `advancedhunt.leaderboard` | View leaderboards |
+| `advancedhunt.progress` | View own progress |
+| `advancedhunt.hint` | Use the hint menu |
 
 ---
+
 ## 🛠️ Admin Permissions
-| ⚙️ Command | 🔐 Permission | 🧾 Description |
-|-------------|----------------|----------------|
-| `/treasurehunt reload` | `advancedhunt.admin.reload` | Reload plugin configuration |
-| `/treasurehunt show` | `advancedhunt.admin.show` | Show glowing treasure armor stands via hologram |
-| `/treasurehunt place` | `advancedhunt.admin.place` | Enter place mode to add/remove treasures |
-| `/treasurehunt list` | `advancedhunt.list` | List all placed treasures/collections |
-| `/treasurehunt reset` | `advancedhunt.admin.reset` | Reset found treasures for a player or all |
-| `/treasurehunt collection edit` (Collection Editor) | `advancedhunt.admin.collection.editor` | Open the collection editor GUI |
-| `/treasurehunt placeitems` (Place Items) | `advancedhunt.admin.place_items` | Manage place items |
-| — | `advancedhunt.admin.collection.create` | Create new collections |
-| — | `advancedhunt.admin.collection.rename` | Rename collections |
-| — | `advancedhunt.admin.rewards` | View and edit treasure rewards |
-| — | `advancedhunt.admin.teleport` | Teleport to treasures |
-| — | `advancedhunt.admin.view_finders` | View who found a treasure |
-| — | `advancedhunt.collection.info` | View collection information and UUID |
+
+These default to **op only**.
+
+| Permission | Description |
+|---|---|
+| `advancedhunt.admin` | **Full admin access** — includes all permissions below |
+| `advancedhunt.admin.reload` | Reload the plugin config |
+| `advancedhunt.admin.place` | Enter place mode |
+| `advancedhunt.admin.place_items` | Use the place items menu |
+| `advancedhunt.admin.show` | Show glowing treasure armor stands |
+| `advancedhunt.admin.reset` | Reset player progress |
+| `advancedhunt.admin.collection.editor` | Open the collection editor GUI |
+| `advancedhunt.admin.collection.create` | Create new collections |
+| `advancedhunt.admin.collection.rename` | Rename collections |
+| `advancedhunt.admin.rewards` | Configure treasure rewards |
+| `advancedhunt.admin.teleport` | Teleport to treasures from the list menu |
+| `advancedhunt.admin.view_finders` | See which players found each treasure |
+| `advancedhunt.collection.info` | View collection UUID and info |
+| `advancedhunt.list` | List all placed treasures |
+| `advancedhunt.treasure.bypass` | See disabled/inactive collections |
 
 ---
-## 🧩 Permission Groups
-### 🛡️ Admin Group  
-**Permission:** `advancedhunt.admin`
-- Includes all admin permissions listed above  
-- Includes `advancedhunt.treasure.bypass`  
-- **Default:** op  
 
-### 👤 Default Group  
-**Permission:** *(no group node — permissions are granted individually)*
-- `advancedhunt.help` — **Default:** true  
-- `advancedhunt.leaderboard` — **Default:** true  
-- `advancedhunt.progress` — **Default:** true  
-- `advancedhunt.hint` — **Default:** true  
+## 📋 Permission Summary
 
----
-## 📜 Permission Summary
-| 🌟 Feature | 🔑 Required Permission | ⚙️ Default |
-|-------------|------------------------|-------------|
-| Basic Help | `advancedhunt.help` | ✅ true |
-| View Leaderboard | `advancedhunt.leaderboard` | ✅ true |
-| View Progress | `advancedhunt.progress` | ✅ true |
-| Request Hints | `advancedhunt.hint` | ✅ true |
-| List Treasures | `advancedhunt.list` | 🔒 op |
-| View Collection Info | `advancedhunt.collection.info` | 🔒 op |
-| Place Treasures | `advancedhunt.admin.place` | 🔒 op |
-| Manage Place Items | `advancedhunt.admin.place_items` | 🔒 op |
-| Show Holograms | `advancedhunt.admin.show` | 🔒 op |
-| Reload Plugin | `advancedhunt.admin.reload` | 🔒 op |
-| Reset Player Data | `advancedhunt.admin.reset` | 🔒 op |
-| Edit Collections | `advancedhunt.admin.collection.editor` | 🔒 op |
-| Rename Collections | `advancedhunt.admin.collection.rename` | 🔒 op |
-| Create Collections | `advancedhunt.admin.collection.create` | 🔒 op |
-| Configure Rewards | `advancedhunt.admin.rewards` | 🔒 op |
-| Teleport to Treasures | `advancedhunt.admin.teleport` | 🔒 op |
-| View Finders | `advancedhunt.admin.view_finders` | 🔒 op |
-| Bypass Treasure Visibility | `advancedhunt.treasure.bypass` | 🔒 op |
-| Full Admin Access | `advancedhunt.admin` | 🔒 op |
+| Feature | Permission | Default |
+|---|---|---|
+| Help command | `advancedhunt.help` | ✅ true |
+| View leaderboard | `advancedhunt.leaderboard` | ✅ true |
+| View progress | `advancedhunt.progress` | ✅ true |
+| Use hints | `advancedhunt.hint` | ✅ true |
+| List treasures | `advancedhunt.list` | 🔒 op |
+| View collection info | `advancedhunt.collection.info` | 🔒 op |
+| Place treasures | `advancedhunt.admin.place` | 🔒 op |
+| Place items menu | `advancedhunt.admin.place_items` | 🔒 op |
+| Show holograms | `advancedhunt.admin.show` | 🔒 op |
+| Reload config | `advancedhunt.admin.reload` | 🔒 op |
+| Reset progress | `advancedhunt.admin.reset` | 🔒 op |
+| Collection editor | `advancedhunt.admin.collection.editor` | 🔒 op |
+| Create collections | `advancedhunt.admin.collection.create` | 🔒 op |
+| Rename collections | `advancedhunt.admin.collection.rename` | 🔒 op |
+| Configure rewards | `advancedhunt.admin.rewards` | 🔒 op |
+| Teleport to treasure | `advancedhunt.admin.teleport` | 🔒 op |
+| View finders | `advancedhunt.admin.view_finders` | 🔒 op |
+| Bypass inactive | `advancedhunt.treasure.bypass` | 🔒 op |
+| Full admin | `advancedhunt.admin` | 🔒 op |
 
 ---
+
 ## 💡 Tips
-- Use a permission manager like **LuckPerms** for full control.
-- All permission nodes use **lowercase** (e.g. `advancedhunt.admin`, not `AdvancedHunt.command.admin`).
+
+- Use **[LuckPerms](https://luckperms.net/)** for fine-grained permission management
+- All nodes are **lowercase**
+- Granting `advancedhunt.admin` gives all admin permissions at once
+- For staff who should help players but not manage collections, grant individual nodes rather than `advancedhunt.admin`
