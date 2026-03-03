@@ -1,4 +1,4 @@
-# 🏆 Leaderboard (v4.0.0)
+# 🏆 Leaderboard
 
 > Per-collection leaderboard tracking top treasure hunters.
 
