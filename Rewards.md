@@ -1,4 +1,4 @@
-# 🎁 Rewards (v4.0.0)
+# 🎁 Rewards
 
 > Configure commands that run when players find treasures — with rarity and preset support.
 
