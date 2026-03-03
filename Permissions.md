@@ -1,4 +1,4 @@
-# 🔑 Permissions (v4.0.0)
+# 🔑 Permissions
 
 > All permission nodes for AdvancedHunt.
 
