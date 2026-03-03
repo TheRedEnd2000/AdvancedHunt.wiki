@@ -1,4 +1,4 @@
-# 💡 Hint System (v4.0.0)
+# 💡 Hint System
 
 > Compass-based treasure hints with interactive minigames.
 
