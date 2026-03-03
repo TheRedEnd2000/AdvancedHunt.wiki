@@ -1,4 +1,4 @@
-# 🔃 Reset (v4.0.0)
+# 🔃 Reset
 
 > Reset player progress manually or on a scheduled basis.
 
