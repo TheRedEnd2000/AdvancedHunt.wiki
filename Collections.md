@@ -1,4 +1,4 @@
-# 📦 Collections (v4.0.0)
+# 📦 Collections
 
 > Collections are independent treasure hunt groups, each with their own settings, requirements, rewards, and leaderboard.
 
