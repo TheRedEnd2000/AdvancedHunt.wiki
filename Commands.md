@@ -1,4 +1,4 @@
-# 📜 Commands (v4.0.0)
+# 📜 Commands
 
 > All available commands. See [Permissions](Permissions) for required permission nodes.
 
