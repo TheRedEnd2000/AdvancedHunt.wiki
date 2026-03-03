@@ -1,4 +1,4 @@
-# 📊 Progress (v4.0.0)
+# 📊 Progress
 
 > Track how many treasures each player has found per collection.
 
