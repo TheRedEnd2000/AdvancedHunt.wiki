@@ -17,9 +17,9 @@ Players explore the world, collect hidden treasures, earn rewards, and compete o
 
 | Dependency | Required | Notes |
 |---|---|---|
-| [NBT-API](https://modrinth.com/plugin/nbtapi) | ✅ Yes | Required for treasure block handling |
-| [PacketEvents](https://modrinth.com/plugin/packetevents) | ✅ Yes | Required since v4.0.0 |
-| [PlaceholderAPI](https://modrinth.com/plugin/placeholderapi) | ❌ Optional | Enables placeholders in scoreboards etc. |
+| [NBT-API](https://modrinth.com/plugin/nbtapi) | Yes | Required for treasure block handling |
+| [PacketEvents](https://modrinth.com/plugin/packetevents) | Yes | Required since v4.0.0 |
+| [PlaceholderAPI](https://modrinth.com/plugin/placeholderapi) | Optional | Enables placeholders in scoreboards etc. |
 
 ---
 
