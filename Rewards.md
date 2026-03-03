@@ -15,11 +15,13 @@ You can set individual rewards per treasure, or global rewards per collection.
 
 ## 🛠️ Opening the Rewards Menu
 
-Look directly at a placed treasure, then run:
+Option 1: Look directly at a placed treasure, then run:
 ```
 /ah rewards
 ```
 Permission: `advancedhunt.admin.rewards`
+
+Option 2: Shift + Right-Click a treasure
 
 ---
 
