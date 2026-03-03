@@ -1,4 +1,4 @@
-# 🔧 Settings (v4.0.0)
+# 🔧 Settings
 
 > General plugin settings — sounds, fireworks, particles, and place items.
 
