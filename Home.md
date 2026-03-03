@@ -23,7 +23,7 @@ Advanced Hunt allows you to create engaging treasure hunts by placing collectibl
 
 ## 🚀 Quick Start
 
-1. **Dependencys**: `Install [NBT-API](https://modrinth.com/plugin/nbtapi) and [Packetevents](https://modrinth.com/plugin/packetevents)`
+1. **Dependencys**: `Install` [NBT-API](https://modrinth.com/plugin/nbtapi) `and` [Packetevents](https://modrinth.com/plugin/packetevents)
 2. **Server**: `Put the plugins into your plugins folder and restart the server`
 3. **Create a collection**: `/advancedhunt collection`
 4. **Place items**: `/advancedhunt place` 
