@@ -55,9 +55,8 @@ The **first** value is the primary command. Changes require a server restart.
 
 ### `/ah place [collection]`
 Enters **place mode**. While in place mode:
-- Right-click a block to mark it as a treasure for the specified collection
-- Right-click an already placed treasure to remove it
-- Your inventory is saved and restored when you exit place mode
+- Place a block to mark it as a treasure for the specified collection
+- Break an already placed treasure to remove it
 - Exit place mode by running `/ah place` again
 
 ### `/ah reset`
