@@ -48,7 +48,7 @@ Rewards are standard Bukkit console commands.
 | `%max_treasures%` | Total treasures in the collection |
 | `%chance%` | The chance the item has configured |
 | `%item%` | The item name from the reward (only for item rewards |
-| `\\n` | Starts a new Line |
+| `\n` | Starts a new Line |
 | `&` | Color und Hex coloring the messages |
 
 ### Examples
