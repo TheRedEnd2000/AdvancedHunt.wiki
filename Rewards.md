@@ -43,9 +43,13 @@ Rewards are standard Bukkit console commands.
 | Placeholder | Replaced with |
 |---|---|
 | `%player%` | The player's name who found the treasure |
-| `%collection%` | The collection name |
-| `%found%` | How many treasures this player has found |
-| `%total%` | Total treasures in the collection |
+| `%remaining_treasures%` | How many treasures this player has left to find |
+| `%found_treasures%` | How many treasures this player has found |
+| `%max_treasures%` | Total treasures in the collection |
+| `%chance%` | The chance the item has configured |
+| `%item%` | The item name from the reward (only for item rewards |
+| `\\n` | Starts a new Line |
+| `&` | Color und Hex coloring the messages |
 
 ### Examples
 
