@@ -1,19 +1,25 @@
 # Navigation
 
-## Core Documentation
-- [🏠 Home](Home)
-- [⚙️ Configuration](Configuration)
-- [📜 Commands](Commands)
-- [🔄 Placeholders](Placeholders)
+## Core
 
-## Menu System
-- [📋 Menu Overview](menus/index)
-- [📦 Collection Management](menus/collection)
-- [📝 Item List](menus/list)
-- [📊 Progress Tracking](menus/progress)
-- [⏰ Requirements System](menus/requirements)
-- [🎁 Rewards Configuration](menus/rewards)
-- [⚙️ Settings Panel](menus/settings)
-- [🔄 Reset Controls](menus/reset)
-- [💡 Hint System](menus/hint)
-- [🏆 Leaderboards](menus/leaderboard)
+- [Home](Home)
+- [Configuration](Configuration)
+- [Commands](Commands)
+- [Placeholders](Placeholders)
+- [Place mode](Placing)
+- [Place item presets](PlaceItems)
+- [ACT scheduling](Scheduling)
+- [Migration](Migration)
+
+## Menus
+
+- [Menu overview](menus/index)
+- [Collection menu](menus/collection)
+- [Treasure list menu](menus/list)
+- [Progress menu](menus/progress)
+- [Requirements menu](menus/requirements)
+- [Rewards menu](menus/rewards)
+- [Settings menu](menus/settings)
+- [Reset menu](menus/reset)
+- [Hint menu](menus/hint)
+- [Leaderboard menu](menus/leaderboard)

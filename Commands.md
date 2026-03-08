@@ -1,60 +1,83 @@
 # Commands
 
-All commands can be customized in the config.yml file. The first command listed will be the main command.
-Default commands: `/treasurehunt`, `/treasures`, `/advancedhunt`, `/aeh`, `/easter`
+AdvancedHunt reads its root command and aliases from `config.yml` under `command.name`.
+
+Default aliases:
+
+```text
+/advancedhunt
+/ah
+/ahunt
+/treasure
+/treasures
+```
 
 ## Player Commands
 
-| Command | Permission | Description |
-|---------|------------|-------------|
-| `/treasurehunt collection` | `AdvancedHunt.command.collection` | Switch between and edit collections |
-| `/treasurehunt help` | `AdvancedHunt.command.help` | Show help messages and command list |
-| `/treasurehunt progress` | `AdvancedHunt.command.progress` | View your treasure hunting progress |
-| `/treasurehunt hint` | `AdvancedHunt.command.hint` | Open hint menu to find treasures easier |
+| Command | Permission | Notes |
+| --- | --- | --- |
+| `/advancedhunt help [query]` | `advancedhunt.help` | Shows command help and filters by query when provided. |
+| `/advancedhunt list` | `advancedhunt.list` | Opens the treasure list only when place mode already has a selected collection; otherwise it prints available collections in chat. |
+| `/advancedhunt list <collection>` | `advancedhunt.list` | Opens the treasure list for a specific collection. |
+| `/advancedhunt leaderboard <collection>` | `advancedhunt.leaderboard` | Opens the leaderboard for a specific collection. |
+| `/advancedhunt progress <collection>` | `advancedhunt.progress` | Opens the player's progress view for a specific collection. |
+| `/advancedhunt hint` | `advancedhunt.hint` | Starts the configured hint workflow and minigame. |
 
 ## Admin Commands
 
-| Command | Permission | Description |
-|---------|------------|-------------|
-| `/treasurehunt place` | `AdvancedHunt.command.place` | Enter place mode to add/remove treasures |
-| `/treasurehunt list` | `AdvancedHunt.command.list` | List all placed treasures |
-| `/treasurehunt show` | `AdvancedHunt.command.show` | Show glowing armor stands at treasure locations |
-| `/treasurehunt reload` | `AdvancedHunt.command.reload` | Reload plugin configuration |
-| `/treasurehunt settings` | `AdvancedHunt.command.settings` | Configure plugin settings |
-| `/treasurehunt reset [player\|all] [collection\|all]` | `AdvancedHunt.command.reset` | Reset found treasures |
-| `/treasurehunt import` | `AdvancedHunt.command.import` | Import custom player head textures |
+| Command | Permission | Notes |
+| --- | --- | --- |
+| `/advancedhunt reload` | `advancedhunt.admin.reload` | Reloads plugin configuration. |
+| `/advancedhunt show <radius> <seconds>` | `advancedhunt.admin.show` | Shows nearby treasures temporarily. Requires PacketEvents. |
+| `/advancedhunt bypass <on|off>` | `advancedhunt.treasure.bypass` | Toggles treasure visibility bypass for the executing player. |
+| `/advancedhunt rewards` | `advancedhunt.admin.rewards` | Opens reward preset management. |
+| `/advancedhunt placeitems` | `advancedhunt.admin.place_items` | Opens reusable place-item preset management. |
+| `/advancedhunt collection` | `advancedhunt.admin.collection.editor` | Opens the collection editor. |
+| `/advancedhunt collection create <name>` | `advancedhunt.admin.collection.create` | Creates a collection. |
+| `/advancedhunt collection edit <name>` | `advancedhunt.admin.collection.edit` | Opens settings for a specific collection. |
+| `/advancedhunt collection delete <name>` | `advancedhunt.admin.collection.delete` | Deletes a collection. |
+| `/advancedhunt collection rename <oldName> <newName>` | `advancedhunt.admin.collection.rename` | Renames a collection. |
+| `/advancedhunt collection info <name>` | `advancedhunt.collection.info` | Shows collection information including the UUID. |
+| `/advancedhunt place` | `advancedhunt.admin.place` | Turns place mode off if you are already placing. |
+| `/advancedhunt place <collection>` | `advancedhunt.admin.place` | Starts place mode for a specific collection. |
+| `/advancedhunt reset all` | `advancedhunt.admin.reset` | Resets all player progress. |
+| `/advancedhunt reset collection <collection>` | `advancedhunt.admin.reset` | Resets progress for one collection. |
+| `/advancedhunt reset player <player>` | `advancedhunt.admin.reset` | Resets all progress for one player. |
+| `/advancedhunt reset player <player> <collection>` | `advancedhunt.admin.reset` | Resets one player's progress in one collection. |
+| `/advancedhunt migrate <yaml|sqlite|mysql> [--force] [--purge]` | `advancedhunt.admin.migrate` | Migrates storage data to another backend. |
 
-## Permission Groups
+See [Migration](Migration) for the target-data safety checks, purge behavior, and MySQL target configuration.
 
-### Admin Group
-Permission: `AdvancedHunt.group.admin`
-- Includes all admin permissions
-- Includes default group permissions
-- Default: op
+## Permission Notes
 
-### Default Group  
-Permission: `AdvancedHunt.group.default`
-- Basic player permissions
-- Default: true
+Declared permission defaults in `plugin.yml`:
 
-## Permission Summary
+| Permission | Default |
+| --- | --- |
+| `advancedhunt.help` | `true` |
+| `advancedhunt.list` | `op` |
+| `advancedhunt.leaderboard` | `true` |
+| `advancedhunt.progress` | `true` |
+| `advancedhunt.collection.info` | `op` |
+| `advancedhunt.hint` | `true` |
+| `advancedhunt.admin` | `op` |
+| `advancedhunt.admin.reload` | `op` |
+| `advancedhunt.admin.show` | `op` |
+| `advancedhunt.admin.collection.editor` | `op` |
+| `advancedhunt.admin.collection.rename` | `op` |
+| `advancedhunt.admin.collection.create` | `op` |
+| `advancedhunt.admin.place` | `op` |
+| `advancedhunt.admin.place_items` | `op` |
+| `advancedhunt.admin.reset` | `op` |
+| `advancedhunt.admin.teleport` | `op` |
+| `advancedhunt.admin.view_finders` | `op` |
+| `advancedhunt.admin.rewards` | `op` |
+| `advancedhunt.treasure.bypass` | `op` |
 
-| Feature | Required Permission | Default |
-|---------|-------------------|---------|
-| Basic Finding | `AdvancedHunt.FindTreasures` | true |
-| Break Treasures | `AdvancedHunt.BreakTreasure` | op |
-| Place Treasures | `AdvancedHunt.PlaceTreasure` | op |
-| Bypass Cooldowns | `AdvancedHunt.IgnoreCooldown` | op |
-| Switch Collections | `AdvancedHunt.ChangeCollections` | true |
-| Create Collections | `AdvancedHunt.CreateCollection` | op |
-| Configure Rewards | `AdvancedHunt.OpenRewards` | op |
+The command code also checks these nodes:
 
-## Command Aliases
-All commands can be used with these prefixes:
-```
-/treasurehunt
-/treasures
-/advancedhunt
-/aeh
-/easter
-```
+- `advancedhunt.admin.collection.edit`
+- `advancedhunt.admin.collection.delete`
+- `advancedhunt.admin.migrate`
+
+At the time of writing, those three permissions are enforced by code but are not declared in `plugin.yml`. If you rely on a permission manager, add them manually.

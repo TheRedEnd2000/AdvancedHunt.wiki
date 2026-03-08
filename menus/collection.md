@@ -1,52 +1,73 @@
 # Collection Menu
 
-The Collection Menu is where you create and manage your treasure hunt collections. Each collection is an independent set of items with its own settings, requirements, and rewards.
+Use `/advancedhunt collection` to open the collection editor.
 
-## Accessing the Menu
-Use `/advancedhunt collection` to open the menu.
+## Purpose
 
-## Menu Layout
+This is the main admin hub for AdvancedHunt. From here you can create collections and open all collection-specific workflows.
 
-The menu shows all your collections with the following information:
-- Collection name
-- Enabled/Disabled status
-- Number of placed items
-- Requirements status
+## What You Manage Here
 
-## Actions
+- Create collections
+- Open a collection for editing
+- Rename collections through the command system
+- Enable or disable a collection
+- Open the ACT requirements editor
+- Open the progress reset schedule editor
+- Open collection reward configuration
+- Set default treasure reward presets
+- Apply preset overrides to existing treasures
+- Configure single-finder and deletion handling behavior
 
-### Creating Collections
-1. Click the "➕ Add Collection" button
-2. Enter collection name in anvil GUI
-3. Set initial status (Enabled/Disabled)
-4. Click create
+## Important Settings In The Collection Editor
 
-### Editing Collections
-Click on any collection to open the editor with these options:
+### Enabled state
 
-- 🔄 Toggle Status: Enable/Disable collection
-- ⚙️ Requirements: Open requirements menu
-- ⏰ Reset Times: Configure auto-reset timing
-- 🗑️ Delete: Remove collection (cannot delete default)
-- 👥 Player Mode: Toggle single/multi player
-- 🎯 Delete Mode: Set item removal behavior
+Controls whether the collection can currently be used, independent of ACT rule availability.
 
-### Collection Settings
-- **Status**: Controls if items can be found
-- **Requirements**: Time/date restrictions
-- **Reset Times**: Automatic progress reset
-- **Player Mode**: Single or multiple finders
-- **Delete Mode**: What happens on removal
+### ACT rules
 
-## Tips
-- Create themed collections for events
-- Use requirements for time-limited hunts
-- Enable single player for competitive events
-- Check requirements before enabling
+Opens the availability rule editor. See [Requirements menu](requirements).
 
-## Navigation
-- [Back to Menu Overview](index)
-- [Configure Requirements](requirements)
-- [Manage Items](list)
-- [Set Rewards](rewards)
-- [Reset Settings](reset)
+### Progress reset
+
+Opens the reset cron editor for this collection only. See [Reset menu](reset).
+
+### Rewards
+
+Opens collection reward editing and reward preset controls. See [Rewards menu](rewards).
+
+### Single-finder behavior
+
+Controls whether one player claiming a treasure prevents other players from claiming it.
+
+### Delete handling
+
+Controls how treasure removal is handled for the collection.
+
+### Hide when not available
+
+This is a real persisted visibility toggle. When enabled, the plugin refreshes treasure visibility so treasures are hidden while the collection is unavailable.
+
+### Hide-after-found
+
+The UI currently exposes this as an in-development option. Do not rely on it as a finished production feature yet.
+
+## Related Commands
+
+```text
+/advancedhunt collection
+/advancedhunt collection create <name>
+/advancedhunt collection edit <name>
+/advancedhunt collection rename <oldName> <newName>
+/advancedhunt collection delete <name>
+/advancedhunt collection info <name>
+```
+
+## Recommended Flow
+
+1. Create the collection.
+2. Configure ACT rules if the collection is time-limited.
+3. Configure reset behavior if progress should recur.
+4. Set collection rewards and default treasure reward presets.
+5. Enter place mode and populate the world.

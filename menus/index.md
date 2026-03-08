@@ -1,92 +1,68 @@
 # Menu System Guide
 
-Advanced Hunt uses an intuitive menu system for configuration and management. This guide explains how to use each menu effectively.
+The modern AdvancedHunt workflow is menu-driven. Most administration happens inside the collection editor and its linked menus.
 
-## Common Controls
+## Main Entry Points
 
-- **Left Click**: Select items, toggle options
-- **Right Click**: Alternative actions (usually removal/deletion)
-- **Shift Click**: Quick actions
-- **Drop Key (Q)**: Special functions
-- **Number Keys (1-9)**: Quick selection in some menus
+- `/advancedhunt collection` opens the collection editor.
+- `/advancedhunt list [collection]` opens the treasure list.
+- `/advancedhunt rewards` opens reward preset management.
+- `/advancedhunt placeitems` opens place-item preset management.
+- `/advancedhunt hint` opens the player hint flow.
 
-## Navigation Elements
+## Common Navigation
 
-All menus include these standard elements:
+Most menus include:
 
-- 🚪 Back Button: Return to previous menu
-- ❌ Close Button: Exit current menu
-- 🔄 Refresh: Update menu contents
-- ⬅️ Previous Page: Navigate multi-page menus
-- ➡️ Next Page: Navigate multi-page menus
+- Previous and next page buttons for paged lists
+- A back button to return to the parent menu
+- A close button
+- Context items that explain the current collection, treasure, or preset
 
-## Main Menus
+Click behavior is menu-specific. Always read the item lore in game because some menus use left click, right click, shift click, or hotbar shortcuts differently.
 
-### [Collection Menu](collection)
-Create and manage item collections
-- Create new collections
-- Edit existing collections
-- Set collection status
-- Configure requirements
+## Menu Map
 
-### [Item List](list)
-View and manage placed items
-- See all placed items
-- Teleport to items
-- View item details
-- Remove items
+### [Collection menu](collection)
 
-### [Progress Menu](progress)
-Track finding progress
-- View found/unfound items
-- See finding timestamps
-- Check coordinates (if enabled)
+Create collections and open collection settings.
 
-### [Requirements Menu](requirements)
-Set finding conditions
-- Time-based requirements
-- Date restrictions
-- Season limitations
-- Requirement combinations
+### [Treasure list menu](list)
 
-### [Rewards Menu](rewards)
-Configure finding rewards
-- Global rewards
-- Individual rewards
-- Reward presets
-- Chance-based rewards
+Browse placed treasures, teleport to them, open reward editing, and view who found a treasure.
 
-### [Settings Menu](settings)
-Adjust plugin behavior
-- Sound settings
-- Visual options
-- Gameplay tweaks
-- System configuration
+### [Progress menu](progress)
 
-### [Reset Menu](reset)
-Configure automatic resets
-- Time-based resets
-- Periodic scheduling
-- Event timing
-- Progress management
+Shows a player's found and unfound treasure progress for a chosen collection.
 
-### [Hint Menu](hint)
-Get help finding items
-- Interactive minigame
-- Location hints
-- Cooldown system
-- Balanced assistance
+### [Requirements menu](requirements)
 
-### [Leaderboard Menu](leaderboard)
-View player rankings
-- Global rankings
-- Collection-specific stats
-- Top players
-- Personal progress
+Edits ACT availability rules for a collection.
 
-## Tips
+### [Rewards menu](rewards)
 
-- Hover over items for additional information
-- Use the search function where available
-- Check menu headers for current context
-- Watch for color-coding of options
+Manages collection rewards, treasure rewards, and reward presets.
+
+### [Settings menu](settings)
+
+Documents the collection-level settings exposed from the collection editor.
+
+### [Reset menu](reset)
+
+Configures the per-collection progress reset cron schedule.
+
+### [Hint menu](hint)
+
+Explains the hint minigame flow and cooldown behavior.
+
+### [Leaderboard menu](leaderboard)
+
+Shows the per-collection ranking view.
+
+## Related Admin Workflows
+
+Two important admin workflows are adjacent to the menu system even though they are not normal player menus:
+
+- Place mode, started with `/advancedhunt place <collection>`
+- Place mode workflow, documented in [Place mode](../Placing)
+- Place-item preset management, opened with `/advancedhunt placeitems` and documented in [Place item presets](../PlaceItems)

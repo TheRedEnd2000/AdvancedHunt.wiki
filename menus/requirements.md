@@ -1,70 +1,58 @@
 # Requirements Menu
 
-The Requirements Menu allows you to set time-based conditions for when items can be found. Requirements can be combined to create complex availability patterns.
+The modern plugin uses ACT rules instead of the old legacy Hours and Season style requirements.
 
-## Accessing the Menu
-Access through the Collection Editor or use `/advancedhunt collection` and select a collection to edit requirements.
+For the full ACT authoring reference, examples, and cron notes, see [ACT scheduling reference](../Scheduling).
 
-## Requirement Types
+## Access
 
-### Hours
-- Set specific hours items are available
-- 24-hour format
-- Multiple hour ranges possible
-- Useful for daily events
+Open a collection from the [Collection menu](collection), then open its requirements editor.
 
-### Date
-- Specific calendar dates
-- Date ranges
-- Recurring dates
-- Holiday scheduling
+## What ACT Means
 
-### Weekday
-- Select specific days of the week
-- Weekend/weekday patterns
-- Weekly rotations
-- Regular schedules
+Each rule combines three parts:
 
-### Month
-- Monthly availability
-- Seasonal patterns
-- Long-term planning
-- Annual events
+```text
+[DATE_RANGE] [DURATION] [CRON_EXPRESSION]
+```
 
-### Year
-- Year-specific events
-- Long-term availability
-- Future scheduling
-- Archive management
+- `DATE_RANGE` limits when the rule can exist.
+- `DURATION` controls how long the collection stays active after a trigger.
+- `CRON_EXPRESSION` controls when activation starts.
 
-### Season
-- Spring/Summer/Fall/Winter
-- Automatic date ranges
-- Themed collections
-- Weather-appropriate hunts
+## Rule Behavior
 
-## Requirement Logic
+- A collection can have multiple ACT rules.
+- Rules are evaluated with OR semantics.
+- If any enabled rule is currently active, the collection is available.
 
-### AND/OR Mode
-- AND: All requirements must match
-- OR: Any requirement can match
-- Toggle between modes
-- Affects all requirements
+## Editor Flow
 
-### Activation Controls
-- Enable/disable all
-- Individual toggles
-- Quick reset
-- Bulk changes
+The requirements editor exposes menus for:
 
-## Tips
-- Use combinations for events
-- Test requirements before enabling
-- Plan seasonal content
-- Consider timezone effects
+- Rule list management
+- Rule creation
+- Date range editing
+- Duration editing
+- Cron editing
+- Preset-assisted ACT setup
 
-## Navigation
-- [Back to Menu Overview](index)
-- [Collection Settings](collection)
-- [Configure Rewards](rewards)
-- [Reset Settings](reset)
+## Examples
+
+```text
+[*] [2h] [0 0 8 * * ?]
+```
+
+Daily hunt, active for two hours starting at 8:00 AM.
+
+```text
+[2025-12-20:2025-12-26] [24h] [0 0 0 * * ?]
+```
+
+Available all day during the defined holiday date range.
+
+## Important Distinction
+
+ACT rules control collection availability.
+
+They do not reset player progress. Progress resets are configured separately in the [Reset menu](reset).

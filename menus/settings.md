@@ -1,49 +1,37 @@
 # Settings Menu
 
-The Settings Menu allows you to customize how Advanced Hunt behaves. These settings affect the entire plugin and all collections.
+The modern plugin does not expose a standalone `/advancedhunt settings` command. Settings are split between:
 
-## Accessing the Menu
-Use `/advancedhunt settings` to open the menu.
+- Global configuration in `config.yml`
+- Collection-level options inside the collection editor
 
-## Available Settings
+## Collection-Level Settings Exposed In The Menu
 
-### Reward Settings
-- **One Item Reward**: Toggle rewards for finding single items
-- **All Items Reward**: Toggle rewards for completing collections
-- Both can be enabled independently
+Depending on the collection and editor context, the settings area can expose:
 
-### Sound Settings
-- **Sound Volume**: Adjust plugin sound effects (0-15)
-- Left click to increase
-- Right click to decrease
-- Affects all plugin sounds
+- Enabled or disabled state
+- ACT rule access
+- Progress reset schedule access
+- Reward configuration access
+- Single-finder behavior
+- Delete handling
+- Hide when not available
+- Default treasure reward preset actions
+- Bulk preset override actions
 
-### Visual Settings
-- **Show Coordinates**: Toggle coordinate display in progress menu
-- **Armorstand Glow**: Duration items glow when revealed (0-120 seconds)
-- **Plugin Prefix**: Toggle prefix on messages
-- **Firework Effects**: Toggle celebration effects
+## What Is Not On This Page
 
-### Gameplay Settings
-- **Nearby Radius**: Distance to detect nearby items (0-50 blocks)
-- **Hint Cooldown**: Apply cooldown on failed hint attempts
-- **One Player Mode**: Allow only one finder per item
-- **Hide for Player**: Hide found items from player
+These are global config topics, not collection editor settings:
 
-### System Settings
-- **Updater**: Toggle automatic update checking
-- **Command Feedback**: Toggle command execution messages
-- **Reset Times**: Configure automatic progress resets
-- **Delete Mode**: Set item removal behavior
+- Updater behavior
+- Storage backend selection
+- Particle settings
+- Global sound definitions
+- Firework palette configuration
+- Hint minigame configuration
 
-## Tips
-- Adjust sound volume based on server sounds
-- Use coordinates for guided hunts
-- Enable fireworks for celebrations
-- Balance hint cooldowns for difficulty
+See [Configuration](../Configuration) for those settings.
 
-## Navigation
-- [Back to Menu Overview](index)
-- [Collection Settings](collection)
-- [Reset Settings](reset)
-- [Configure Requirements](requirements)
+## Current Limitation
+
+The collection editor exposes a hide-after-found style control in the UI, but that path is currently marked in development. Do not treat it as a finished documented feature.

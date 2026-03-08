@@ -1,59 +1,55 @@
 # Hint Menu
 
-The Hint Menu provides a minigame interface for players to earn hints about unfound items. This system balances assistance with challenge through an interactive clicking game.
+Use `/advancedhunt hint` to start the hint workflow.
 
-## Accessing the Menu
-Use `/advancedhunt hint` to open the menu.
+## How Hints Work
 
-## Minigame Mechanics
+The hint system searches for a nearby unfound treasure and, if the player succeeds, reveals a coordinate hint.
 
-### Basic Rules
-- Click highlighted slots quickly
-- Don't click the same slot twice
-- Complete the sequence for a hint
-- Fail conditions reset progress
+The exact coordinate behavior is configured with `hint.reveal-coordinate`:
 
-### Game Elements
-- Green highlight shows target
-- Red glass shows invalid slots
-- Counter shows progress
-- Timer limits response time
+- `X`
+- `Z`
+- `RANDOM`
 
-### Success/Failure
-- Success reveals coordinates
-- Failure applies cooldown
-- Progress tracking
-- Visual feedback
+## Available Minigame Modes
 
-## Hint Information
+### Reaction
 
-### Coordinate Hints
-- Random coordinate revealed (X or Z)
-- Y coordinate always shown
-- Direction guidance
-- Distance indication
+The player must click the moving target quickly enough to reach the required click count.
 
-### Cooldown System
-- Prevents hint spam
-- Configurable duration
-- Optional on failure
-- Server-wide timing
+Relevant config:
 
-## Tips
-- Watch for quick transitions
-- Stay focused on current slot
-- Plan hint usage carefully
-- Consider cooldown timing
+- `hint.minigames.reaction.required-clicks`
+- `hint.minigames.reaction.update-time`
 
-## Settings
-Configure in settings menu:
-- Cooldown duration
-- Failure penalties
-- Success rewards
-- Game difficulty
+### Memory
 
-## Navigation
-- [Back to Menu Overview](index)
-- [Progress View](progress)
-- [Settings Menu](settings)
-- [Leaderboard](leaderboard)
+The player repeats a growing sequence.
+
+Relevant config:
+
+- `hint.minigames.memory.rounds`
+- `hint.minigames.memory.display-time`
+
+### Random
+
+The plugin can choose between enabled minigame types automatically.
+
+## Cooldown Behavior
+
+The hint system supports:
+
+- A normal cooldown after use
+- Optional cooldown on failure
+- Optional cooldown exemption or inclusion for operators
+
+## Related Config
+
+- `hint.enabled`
+- `hint.cooldown-seconds`
+- `hint.proximity-range`
+- `hint.apply-cooldown-on-fail`
+- `hint.apply-cooldown-to-operators`
+- `hint.minigames.enabled`
+- `hint.minigames.type`

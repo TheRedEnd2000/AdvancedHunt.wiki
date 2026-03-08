@@ -1,70 +1,31 @@
 # Reset Menu
 
-The Reset Menu allows you to configure automatic reset timers for collections. This system enables periodic resets of player progress for recurring events.
+The reset menu configures a collection's player progress reset schedule.
 
-## Accessing the Menu
-Access through the Collection Editor by clicking the reset times option.
+## Important Distinction
 
-## Time Components
+This menu does not control when a collection is available.
 
-### Years
-- Set multi-year intervals
-- Long-term event planning
-- Annual reset cycles
-- Future scheduling
+- Availability is handled by ACT rules in the [Requirements menu](requirements).
+- Reset rules decide when stored player progress for the collection is cleared.
 
-### Months
-- Monthly reset patterns
-- Seasonal resets
-- Regular intervals
-- Event scheduling
+## Access
 
-### Days
-- Daily reset timing
-- Weekly patterns
-- Short-term cycles
-- Regular maintenance
+Open a collection in the [Collection menu](collection), then open its reset editor.
 
-### Hours
-- Hourly precision
-- Time-of-day resets
-- Server maintenance
-- Daily events
+## What The Modern Reset System Does
 
-### Minutes
-- Fine-tuned timing
-- Precise scheduling
-- Quick cycles
-- Event coordination
+- Stores a per-collection progress reset schedule
+- Reuses cron-style editing instead of separate year, month, day counters
+- Lets admins clear or replace the schedule
 
-### Seconds
-- Exact timing
-- Countdown events
-- Precise resets
-- Technical timing
+## Good Uses
 
-## Controls
+- Weekly competitive hunts
+- Seasonal events with recurring score resets
+- Monthly server-wide treasure races
 
-### Time Adjustment
-- Left click to increase
-- Right click to decrease
-- Middle click to reset to 0
-- Visual countdown display
+## Planning Advice
 
-### Reset Options
-- Reset all timers
-- Individual adjustments
-- Quick configuration
-- Bulk changes
-
-## Tips
-- Plan resets around events
-- Consider timezone differences
-- Test timing on small scale
-- Coordinate with server schedule
-
-## Navigation
-- [Back to Menu Overview](index)
-- [Collection Settings](collection)
-- [Configure Requirements](requirements)
-- [Settings Menu](settings)
+- Keep ACT availability and progress reset rules aligned.
+- Avoid resetting progress in the middle of an active event window unless that is the intended design.

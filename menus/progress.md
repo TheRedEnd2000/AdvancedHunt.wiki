@@ -1,39 +1,27 @@
 # Progress Menu
 
-The Progress Menu shows your personal item finding progress for the current collection. It provides a clear overview of which items you've found and which are still to be discovered.
+Use `/advancedhunt progress <collection>` to open your progress for one collection.
 
-## Accessing the Menu
-Use `/advancedhunt progress` to open the menu.
+## Scope
 
-## Menu Layout
+Progress is always collection-specific in the modern plugin.
 
-Items are displayed with different indicators:
-- ✅ Found items (green)
-- ❌ Unfound items (red)
-- 📍 Location info (if enabled)
+## What Players See
 
-Each found item shows:
-- Finding date
-- Finding time
-- Coordinates (if enabled)
-- Item material/type
+- Which treasures in the collection have been found
+- Which treasures are still unfound
+- Timestamps for found treasures
+- Exact locations for found treasures when the menu is allowed to show them
 
-## Features
+Unfound entries stay concealed. Players can track progress without the menu spoiling hidden treasure locations.
 
-### Location Display
-- Optional coordinate display
-- Configurable in settings menu
-- Helps track finding patterns
-- Shows X/Y/Z position
+## Availability Note
 
-### Collection Management
-- Switch between collections
-- Track multiple hunts
-- Independent progress
-- Collection-specific stats
+If a collection is currently unavailable, the command can still open the progress view after warning the player. That means progress history remains inspectable even when the hunt is not active.
 
-## Navigation
-- [Back to Menu Overview](index)
-- [View Leaderboards](leaderboard)
-- [Get Hints](hint)
-- [Collection Settings](collection)
+## Use Cases
+
+- Event participation tracking
+- Verifying whether a player already found a treasure
+- Reviewing found locations after an event
+- Comparing progress with the [Leaderboard menu](leaderboard)

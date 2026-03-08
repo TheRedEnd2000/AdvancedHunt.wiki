@@ -1,64 +1,46 @@
 # Rewards Menu
 
-The Rewards Menu allows you to configure commands that execute when players find items. The system supports both global rewards (for all items) and individual rewards (specific to each item).
+Reward editing exists in three layers in the modern plugin.
 
-## Accessing the Menu
-Access through the Collection Editor or Item List menu by selecting an item to edit rewards.
+## Collection Rewards
 
-## Types of Rewards
+Collection rewards are executed for collection-wide milestones and collection contexts.
 
-### Global Rewards
-- Apply to all items in a collection
-- Consistent base rewards
-- Easier mass configuration
-- Collection-wide changes
+## Treasure Rewards
 
-### Individual Rewards
-- Specific to single items
-- Unique special rewards
-- Item-specific prizes
-- Location-based rewards
+Treasure rewards are attached to a specific placed treasure.
 
-## Features
+## Reward Presets
 
-### Reward Configuration
-- Command-based rewards
-- Chance percentages
-- Enable/disable toggles
-- Preset management
+Reward presets let you save reusable reward configurations and apply them across collections or treasures.
 
-### Command System
-- Supports all server commands
-- Player-specific variables
-- Collection variables
-- Progress tracking
+## Important Preset Behaviors
 
-### Preset System
-- Save reward configurations
-- Load saved presets
-- Default presets
-- Quick application
+### Default treasure preset
 
-### Chance System
-- Percentage-based activation
-- Multiple reward tiers
-- Rarity levels
-- Weighted rewards
+A collection can define a default treasure reward preset. Newly placed treasures inherit that default.
 
-## Tips
-- Use placeholders in commands
-- Test rewards before enabling
-- Balance reward chances
-- Create themed reward sets
+### Bulk override
 
-## Common Placeholders
-- %PLAYER% - Player name
-- %TREASURES_FOUND% - Total found
-- %TREASURES_MAX% - Collection total
-- %PREFIX% - Plugin prefix
+The collection editor can also apply a preset over existing treasures in bulk. This is different from setting the default for future placements.
 
-## Navigation
-- [Back to Menu Overview](index)
-- [Collection Settings](collection)
-- [Configure Requirements](requirements)
-- [Item List](list)
+### Preset management command
+
+Use `/advancedhunt rewards` to open reward preset management directly.
+
+## Reward Entry Options
+
+Each reward entry supports:
+
+- A command string
+- An enabled or disabled state
+- A chance value
+
+The reward blacklist in `config.yml` still applies when editing rewards.
+
+## Practical Workflow
+
+1. Build a reusable preset.
+2. Set it as the collection's default treasure preset if future placements should inherit it.
+3. Apply a bulk override if already placed treasures must be updated.
+4. Open a treasure from the [Treasure list menu](list) for one-off reward changes.

@@ -1,37 +1,24 @@
 # Leaderboard Menu
 
-The Leaderboard Menu displays player rankings and statistics for item finding. It provides multiple views to track competition and progress across collections.
+Use `/advancedhunt leaderboard <collection>` to open the leaderboard for one collection.
 
-## Accessing the Menu
-Use `/advancedhunt leaderboard` to open the menu.
+## Scope
 
-## Display Information
+The modern plugin uses collection-specific leaderboards. There is no global all-collections leaderboard command in the current command surface.
 
-### Player Entry
-- Player name
-- Items found
-- Items remaining
-- Collection progress
-- Ranking position
-- Top 10 indicator
+## What The Menu Shows
 
-### Collection Stats
-- Collection-specific rankings
-- Independent leaderboards
-- Progress tracking
-- Competition status
+- Ranked player entries for the chosen collection
+- Score values based on treasures found
+- The player's own position section
+- Paged output when the collection has many participants
 
-## Features
+## Config Interaction
 
-### Sorting Options
-- Switch between view modes
-- Update rankings live
-- Track position changes
-- Filter by collection
+- `leaderboard.display-limit` caps how many entries are shown in the GUI.
+- `leaderboard.cache-refresh-interval` controls how often cached leaderboard data refreshes.
 
+## Related Features
 
-## Navigation
-- [Back to Menu Overview](index)
-- [Progress View](progress)
-- [Collection Settings](collection)
-- [Hint Menu](hint)
+- PlaceholderAPI exposes collection-specific leaderboard placeholders.
+- The [Progress menu](progress) gives per-player detail, while this menu focuses on ranking.

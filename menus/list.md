@@ -1,47 +1,47 @@
-# Item List Menu
+# Treasure List Menu
 
-The Item List menu shows all placed items in the current collection and allows you to manage them.
+Use `/advancedhunt list <collection>` to open the treasure list directly.
 
-## Accessing the Menu
-Use `/advancedhunt list` to open the menu.
+If you run `/advancedhunt list` without a collection, the command only opens the menu when your current place-mode context already has a selected collection. Otherwise, it prints the available collections in chat.
 
-## Menu Layout
+## Purpose
 
-Each item entry shows:
-- Item ID
-- Location coordinates (X/Y/Z)
-- Date and time placed
-- Times found by players
-- Item material/type
+This menu is the main inspection view for already placed treasures in a collection.
 
-## Actions
+## What The List Shows
 
-### Viewing Items
-- **Left Click**: Teleport to item location
-- **Right Click**: View detailed information
-  - List of players who found it
-  - Finding timestamps
-  - Individual rewards
+- Treasure entries for the selected collection
+- Paging controls for large collections
+- Collection context
+- Treasure-specific actions for management and review
 
-### Managing Items
-- Use the collection selector to switch collections
-- Click refresh to update the list
-- Navigate pages for large collections
+## Common Admin Actions
 
-### Information Display
-- Coordinates shown in X/Y/Z format
-- Timestamps in server time
-- Player counts update live
-- Material icons match actual items
+### Teleport to a treasure
 
-## Tips
-- Use teleport to quickly check item placements
-- Monitor popular/unpopular locations
-- Track finding patterns with timestamps
-- Keep item IDs for reference when setting rewards
+The menu supports teleport-oriented review so admins can quickly inspect placements in the world.
 
-## Navigation
-- [Back to Menu Overview](index)
-- [Collection Settings](collection)
-- [Configure Rewards](rewards)
-- [Progress View](progress)
+### View who found a treasure
+
+The menu links into the finder view for a treasure. This is the workflow behind the `advancedhunt.admin.view_finders` permission.
+
+### Edit treasure rewards
+
+You can jump from a treasure entry into treasure-specific reward editing.
+
+### Open the treasure action menu
+
+On platforms or setups such as Bedrock via Geyser, the plugin may use an action-style fallback menu instead of relying on the exact same click pattern as Java clients.
+
+## Operational Notes
+
+- This page is for existing placed treasures, not for place-item presets.
+- Use `/advancedhunt placeitems` to manage reusable place-item groups.
+- Use `/advancedhunt place <collection>` to enter or exit place mode.
+
+## Typical Workflow
+
+1. Open the treasure list for a collection.
+2. Review placements and teleport where needed.
+3. Inspect finders when a report or dispute needs verification.
+4. Open treasure rewards for one-off adjustments.

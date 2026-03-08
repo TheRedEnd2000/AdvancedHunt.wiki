@@ -1,108 +1,206 @@
 # Configuration Guide
 
-## Main Configuration (config.yml)
+This page documents the shipped `config.yml` for the current AdvancedHunt plugin line.
 
-### Basic Settings
+## Storage
+
 ```yaml
-messages-lang: en  # Available: en, de, fr, vn, bn, zh
-plugin-name-singular: "treasure"  # Single item name
-plugin-name-plural: "treasures"   # Plural item name
-prefix: '&f[&eAdvancedHunt&f] &r' # Plugin prefix
+storage:
+  type: SQLITE
+  mysql:
+    host: localhost
+    port: 3306
+    database: advancedhunt
+    username: root
+    password: password
 ```
 
-### Core Settings
+- `type` supports `SQLITE`, `MYSQL`, and `YAML`.
+- The `mysql` block is only used when `type: MYSQL`.
+
+## Language And Commands
+
 ```yaml
-Settings:
-  SoundVolume: 3                    # Sound volume (0-15)
-  Updater: true                     # Check for updates
-  PlayerFoundOneEggRewards: true    # Single treasure rewards
-  PlayerFoundAllEggsReward: true    # All treasures rewards
-  ShowCoordinatesWhenEggFoundInProgressInventory: false
-  ShowFireworkAfterEggFound: true   # Celebration effect
-  ArmorstandGlow: 10               # Glow duration in seconds
-  ShowEggsNearbyMessageRadius: 10   # Nearby notification radius
-  PluginPrefixEnabled: true        # Show prefix in messages
+language: en
+
+command:
+  name: advancedhunt|ah|ahunt|treasure|treasures
+  brigadier-integration: false
 ```
 
-### Hint System
+- `language` selects the built-in language set.
+- Supported values: `en`, `de`, `bn`, and `vi`.
+- `command.name` defines the main command and aliases with `|` separators.
+- `brigadier-integration` enables native command suggestions on supported servers.
+
+## Reward Safety
+
 ```yaml
-Settings:
-  HintCount: 25                    # Required clicks
-  HintCooldownSeconds: 1800        # Cooldown between hints
-  HintUpdateTime: 20               # Update interval in ticks
-  HintApplyCooldownOnFail: true    # Apply cooldown on failure
+rewards:
+  command-blacklist:
+    - "^([^:]+:)?execute\\b"
+    - "^([^:]+:)?op\\b"
+    - "^([^:]+:)?deop\\b"
+    - "^([^:]+:)?kill\\b"
+  block-execution: true
 ```
 
-### Rarity System
+- The shipped config contains a longer default blacklist than the short sample shown above.
+- `command-blacklist` uses case-insensitive regular expressions.
+- `block-execution: true` blocks blacklisted commands during execution, not only while editing them.
+
+## Particle Settings
+
 ```yaml
-send-rarity-messages: true
-Rarity:
-  common:
-    display: '&fCOMMON'
-    min: 50
-    max: 100
-  uncommon:
-    display: '&aUNCOMMON' 
-    min: 10
-    max: 50
-  # ... more rarities
+particle-settings:
+  enabled: true
+  view-distance: 32
+  not-found:
+    enabled: true
+    particle: CRIT
+  found-by-player:
+    enabled: true
+    particle: HAPPY_VILLAGER
+  found-by-others:
+    enabled: false
+    particle: WAX_OFF
 ```
 
-### Command Blacklist
+- `enabled` toggles the entire particle system.
+- `view-distance` controls how far particle rendering is attempted.
+- Each particle profile also supports `count`, `speed`, and `offset.x/y/z`.
+
+## Proximity And Leaderboard
+
 ```yaml
-BlacklistedCommands:
-  - op
-  - kill
-  - summon
-  # ... more commands
+proximity-settings:
+  enabled: true
+  range: 10
+
+leaderboard:
+  display-limit: 100
+  cache-refresh-interval: 300
 ```
 
-## Collection Files (eggs/*.yml)
+- `proximity-settings` controls the action bar notification when players are near a treasure.
+- `leaderboard.display-limit` caps GUI entries per collection.
+- `leaderboard.cache-refresh-interval` controls how often leaderboard data is refreshed.
 
-Each collection has its own configuration file with:
-- Placed treasures
-- Requirements (time/date restrictions)
-- Rewards
-- Reset settings
+## Hint System
 
-Example structure:
 ```yaml
-PlacedEggs:
-  '0':
-    Rewards:
-      '0':
-        command: "..."
-        enabled: true
-        chance: 100.0
-    World: world
-    X: -146
-    Y: 71 
-    Z: -306
-Requirements:
-  Hours:
-    '0': true
-  # ... more requirements
-Reset:
-  Year: 0
-  Month: 0
-  Day: 0
-Enabled: true
-MaxEggs: 3
+hint:
+  enabled: true
+  cooldown-seconds: 300
+  proximity-range: 50
+  apply-cooldown-on-fail: true
+  apply-cooldown-to-operators: false
+  reveal-coordinate: RANDOM
+  minigames:
+    enabled: true
+    type: RANDOM
+    reaction:
+      enabled: true
+      required-clicks: 15
+      update-time: 20
+    memory:
+      enabled: true
+      rounds: 5
+      display-time: 20
 ```
 
-## Player Data (playerdata/*.yml)
+- `reveal-coordinate` supports `X`, `Z`, or `RANDOM`.
+- `type` supports `REACTION`, `MEMORY`, and `RANDOM`.
+- Reaction mode uses `required-clicks` and `update-time`.
+- Memory mode uses `rounds` and `display-time`.
 
-Stores per-player progress:
+## Updater
+
 ```yaml
-FoundEggs:
-  collection_name:
-    Count: 3
-    Name: PlayerName
-    '0':
-      World: world
-      X: -146
-      Y: 71
-      Z: -306
-      Date: 06.10.2024
-      Time: '17:32:05'
+updater:
+  enabled: true
+  dependencies:
+    PacketEvents: false
+    NBT-API: false
+    PlaceholderAPI: false
 ```
+
+- `enabled` checks for AdvancedHunt updates.
+- Dependency flags control optional dependency update checks.
+
+## Sounds
+
+```yaml
+sounds:
+  enabled: true
+  treasure-found:
+    enabled: true
+    sound: ENTITY_PLAYER_LEVELUP
+    volume: 1.0
+    pitch: 1.5
+```
+
+The same structure is used for:
+
+- `collection-completed`
+- `treasure-placed`
+- `treasure-broken`
+- `treasure-already-found`
+- `treasure-claimed-by-other`
+- `block-protected`
+- `place-mode-break-denied`
+- `place-mode-collect-denied`
+- `collection_unavailable`
+
+Each sound block supports `enabled`, `sound`, `volume`, and `pitch`.
+
+## Fireworks
+
+```yaml
+fireworks:
+  enabled: true
+  silent: false
+  power:
+    min: 1
+    max: 2
+  effects:
+    flicker: true
+    trail: true
+    types:
+      - BALL
+      - STAR
+  colors:
+    list:
+      - AQUA
+      - BLUE
+  fade-colors:
+    enabled: true
+    list:
+      - WHITE
+      - SILVER
+```
+
+- `power.min` and `power.max` define the random flight strength.
+- `effects.types` chooses the allowed random firework shapes.
+- `colors.list` and `fade-colors.list` define the color pools.
+
+## Migration Target
+
+```yaml
+migration:
+  target:
+    host: localhost
+    port: 3306
+    database: advancedhunt_target
+    username: root
+    password: password
+```
+
+These values are used as the destination when migrating into MySQL.
+
+## Related Pages
+
+- [Commands](Commands)
+- [Placeholders](Placeholders)
+- [Requirements menu](menus/requirements)
+- [Reset menu](menus/reset)
