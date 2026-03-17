@@ -13,9 +13,11 @@
 %advancedhunt_<type>_<collection>_<rank>%
 ```
 Replace `<collection>` with the collection UUID (preferred) or collection name.  
-Replace `<rank>` with a number like `1`, `2`, `3`, etc.
+Replace `<rank>` with a number like `1`, `2`, `3`, etc.  
+Replace `<type>` with the below listed types like `found_count`, `collection_size`, etc.
 
-> 💡 **UUID vs. Name:** UUIDs are recommended to avoid ambiguity with collection names containing underscores.
+> 💡 **UUID vs. Name:** UUIDs are recommended to avoid ambiguity with collection names containing underscores.  
+>  You can recive the UUID of a collection with `/ah collection info <collection>`
 ---
 ## 👤 Player Placeholders
 | Placeholder | Returns |
@@ -60,5 +62,5 @@ Useful for scoreboards, holograms, or signs showing the top players.
 ## 💡 Tips
 - If a placeholder returns empty or `null`, configure the fallback text in the language file
 - Collection names are **case-sensitive** — use exactly the name you set in `/ah collection create`
-- UUIDs can be found via `/ah collection list` and are the preferred identifier format
+- UUIDs can be found via `/ah collection info <collection>` and are the preferred identifier format
 - Leaderboard placeholders read from the leaderboard cache — update frequency is controlled by `cache-refresh-interval` in `config.yml`
