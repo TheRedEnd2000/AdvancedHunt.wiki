@@ -34,7 +34,6 @@ Permission: `advancedhunt.list` (default: op)
 
 - **Paginated** — long lists use Next/Previous page buttons
 - **Real-time** — placing or removing a treasure updates the list immediately
-- **World-filtered** — only shows treasures in the world you are currently in
 - **Teleport** — click a treasure entry to teleport directly to it (requires `advancedhunt.admin.teleport`)
 
 ---
