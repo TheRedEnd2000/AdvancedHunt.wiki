@@ -13,9 +13,6 @@
 ```
 Permission: `advancedhunt.progress` (default: true for all players)
 
-- Without `[collection]`: shows all collections with found/total counts
-- With `[collection]`: opens that collection's detailed progress view
-
 ---
 
 ## 📋 What the Progress Menu Shows
