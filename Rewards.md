@@ -68,12 +68,6 @@ Each reward has a configurable **rarity/chance** (percentage).
 When a player finds a treasure, a random roll determines which rewards they receive.  
 You can have multiple rewards with different rarities on one treasure.
 
-| Rarity | Chance | Example use |
-|---|---|---|
-| Common | 80–100% | Small money reward |
-| Uncommon | 30–60% | Item reward |
-| Rare | 5–15% | Large reward or unique item |
-
 ---
 
 ## 💾 Presets
