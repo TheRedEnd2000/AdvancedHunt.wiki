@@ -76,9 +76,8 @@ Opened with `/ah collection edit <name>`. You can configure:
 ```
 
 While in place mode:
-- **Right-click** any block to mark it as a treasure in this collection
-- **Right-click** an already placed treasure to remove it
-- Your inventory is saved and restored when you exit
+- **Place** any block to mark it as a treasure in this collection
+- **Break** an already placed treasure to remove it
 - Exit by running `/ah place` again or using the exit item in your hotbar
 
 ---
