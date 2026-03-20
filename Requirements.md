@@ -9,7 +9,7 @@
 ## 📌 What are Requirements?
 
 Requirements let you define **when** a collection is active.  
-If the requirements are **not met**, the collection's treasures become invisible to players (client-side).
+If the requirements are **not met**, the collection's treasures become invisible to players client-side (if active).
 
 This is perfect for:
 - 🐣 Easter egg hunts (active April)
