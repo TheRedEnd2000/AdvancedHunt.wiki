@@ -60,7 +60,6 @@ Useful for scoreboards, holograms, or signs showing the top players.
 ```
 ---
 ## 💡 Tips
-- If a placeholder returns empty or `null`, configure the fallback text in the language file
 - Collection names are **case-sensitive** — use exactly the name you set in `/ah collection create`
 - UUIDs can be found via `/ah collection info <collection>` and are the preferred identifier format
 - Leaderboard placeholders read from the leaderboard cache — update frequency is controlled by `cache-refresh-interval` in `config.yml`
