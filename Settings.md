@@ -82,7 +82,10 @@ particle-settings:
     particle: CRIT
     count: 3
     speed: 0.01
-    offset: {x: 0.3, y: 0.3, z: 0.3}
+    offset:
+      x: 0.3
+      y: 0.3
+      z: 0.3
 ```
 
 ---
