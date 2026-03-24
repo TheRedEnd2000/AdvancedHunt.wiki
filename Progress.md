@@ -9,7 +9,7 @@
 ## 🎮 Opening the Progress Menu
 
 ```
-/ah progress [collection]
+/ah progress <collection>
 ```
 Permission: `advancedhunt.progress` (default: true for all players)
 
@@ -17,19 +17,11 @@ Permission: `advancedhunt.progress` (default: true for all players)
 
 ## 📋 What the Progress Menu Shows
 
-- All collections the player has progress in
-- Found count vs. total for each collection (e.g. `12 / 25`)
-- Color-coded completion state (in-progress vs. completed)
-- Optionally: coordinates of each found treasure
-
----
-
-## ⚙️ Coordinate Display
-
-Players can optionally see the coordinates of treasures they have already found.  
-This is configured in the collection editor or config:
-
-> **Note:** This setting may be toggled per-collection in the GUI.
+- One collection per command invocation
+- Found count vs. total for that collection (e.g. `12 / 25`)
+- A stats item showing found count and completion percentage
+- A treasure-by-treasure list using the `gui.progress.treasure.*` message keys
+- The progress menu is currently **view-only**; clicking treasure entries does nothing
 
 ---
 
@@ -37,10 +29,12 @@ This is configured in the collection editor or config:
 
 | Placeholder | Returns |
 |---|---|
-| `%advancedhunt_found_<collection>%` | Treasures found by this player |
-| `%advancedhunt_total_<collection>%` | Total treasures in the collection |
-| `%advancedhunt_remaining_<collection>%` | Remaining unfound treasures |
-| `%advancedhunt_rank_<collection>%` | This player's leaderboard rank |
+| `%advancedhunt_found_treasures_<collection>%` | Treasures found by this player |
+| `%advancedhunt_max_treasures_<collection>%` | Total treasures in the collection |
+| `%advancedhunt_remaining_count_<collection>%` | Remaining unfound treasures |
+| `%advancedhunt_remaining_treasures_<collection>%` | Alias for `remaining_count` |
+
+See [Placeholders](Placeholders) for the full list.
 
 ---
 
@@ -48,9 +42,12 @@ This is configured in the collection editor or config:
 
 Admin command to reset one or all players:
 ```
-/ah reset <player|all> <collection|all>
+/ah reset all
+/ah reset collection <collection>
+/ah reset player <player>
+/ah reset player <player> <collection>
 ```
-See [Reset](reset) for full details.
+See [Reset](Reset) for full details.
 
 ---
 

@@ -116,4 +116,5 @@ updater:
     PlaceholderAPI: false
 ```
 
-Set dependency values to `true` only if you want the plugin to automatically download updates for those dependencies.
+Set dependency values to `true` if you want AdvancedHunt to automatically download updates for those dependencies.  
+When a required dependency is missing and auto-download is enabled, the plugin will attempt to download it and asks for a restart afterwards.

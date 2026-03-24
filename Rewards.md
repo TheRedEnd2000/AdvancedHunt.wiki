@@ -8,8 +8,8 @@
 
 ## 📌 Overview
 
-Rewards are **console commands** executed when a player finds a treasure.  
-You can set individual rewards per treasure, or global rewards per collection.
+Rewards run when players find treasures or complete collections.  
+The current system supports multiple reward entry types, not just console commands.
 
 ---
 
@@ -29,36 +29,45 @@ Option 2: Shift + Right-Click a treasure
 
 | Type | Description |
 |---|---|
-| **Individual** | Executed for **each player** personally when they find the treasure |
-| **Global** | Executed **once** when any player first finds the treasure (e.g. server announcement) |
+| **COMMAND** | Run a server command |
+| **ITEM** | Grant an item reward |
+| **CHAT_MESSAGE** | Send a private formatted chat message |
+| **CHAT_MESSAGE_BROADCAST** | Send a formatted broadcast-style chat message |
+
+Treasure rewards are edited per treasure with `/ah rewards` or shift-right-click.  
+Collection completion rewards are configured from the collection settings menu.
 
 ---
 
-## ⌨️ Reward Commands
+## ⌨️ Reward Content
 
-Rewards are standard Bukkit console commands.
+Command rewards use standard Bukkit console commands. Chat and item rewards use the same placeholder replacer shown below.
 
 ### Supported Placeholders
 
 | Placeholder | Replaced with |
 |---|---|
 | `%player%` | The player's name who found the treasure |
+| `%prefix%` | The reward prefix value from config, or `[AdvancedHunt]` if no prefix is set |
 | `%remaining_treasures%` | How many treasures this player has left to find |
 | `%found_treasures%` | How many treasures this player has found |
 | `%max_treasures%` | Total treasures in the collection |
 | `%chance%` | The chance the item has configured |
-| `%item%` | The item name from the reward (only for item rewards |
-| `\n` | Starts a new Line |
-| `&` | Color und Hex coloring the messages |
+| `%item%` | The reward item name *(only for item rewards)* |
+| `\n` | Starts a new line |
+| `&` | Converts color codes to `§` formatting |
 
 ### Examples
 
 ```yaml
 give %player% diamond 1
 eco give %player% 500
-broadcast &6%player% &ffound a treasure in &e%collection%&f! (%found%/%total%)
-titles send %player% title "&6Treasure Found!" subtitle "&7Keep exploring!"
+broadcast &6%player% &ffound a treasure! &7(%found_treasures%/%max_treasures%)
+msg %player% &eOnly &6%remaining_treasures% &etreasure(s) left in this collection.
+say Reward rolled at %chance% for %player%.
 ```
+
+> ℹ️ The current reward placeholder replacer does **not** provide `%collection%`, `%found%`, or `%total%`.
 
 ---
 
@@ -75,7 +84,7 @@ You can have multiple rewards with different rarities on one treasure.
 Save a set of rewards as a **preset** and apply it quickly to multiple treasures.
 
 - Created in the Rewards Menu GUI
-- Preset name must be **more than 2 characters**
+- Preset names must be non-empty and unique for their preset type
 - Great for applying the same reward pool to all treasures in a collection
 
 ---

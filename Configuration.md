@@ -23,7 +23,7 @@ storage:
     username: root
     password: password
 
-# Supported languages: en, de, fr, vn, bn, zh
+# Supported languages: en, de, bn, vi
 language: en
 
 command:
@@ -245,7 +245,7 @@ migration:
 ### Language
 | Key | Options |
 |---|---|
-| `language` | `en`, `de`, `fr`, `vn`, `bn`, `zh` |
+| `language` | `en`, `de`, `bn`, `vi` |
 
 ### Command
 | Key | Description |

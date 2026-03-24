@@ -11,10 +11,11 @@
 ```
 /ah list [collection]
 ```
-Permission: `advancedhunt.list` (default: op)
+Permission: `advancedhunt.admin.list`
 
-- Without `[collection]`: lists treasures across all collections in the current world
-- With `[collection]`: filters to that collection
+- With `[collection]`: opens that collection's list menu directly
+- Without `[collection]`: opens your current place-mode collection if one is selected
+- If no collection is selected, the plugin prints available collections and a hint message instead
 
 ---
 
@@ -22,19 +23,22 @@ Permission: `advancedhunt.list` (default: op)
 
 | Info | Permission Required |
 |---|---|
-| Treasure coordinates (X, Y, Z) | `advancedhunt.list` |
-| World name | `advancedhunt.list` |
-| Collection name | `advancedhunt.list` |
+| Treasure coordinates (X, Y, Z) | `advancedhunt.admin.list` |
+| World name | `advancedhunt.admin.list` |
+| Collection name | `advancedhunt.admin.list` |
 | Which players found it | `advancedhunt.admin.view_finders` |
-| Teleport button | `advancedhunt.admin.teleport` |
+| Left-click teleport | `advancedhunt.admin.teleport` |
+| Shift-left rewards editor | `advancedhunt.admin.rewards` |
 
 ---
 
 ## 🔍 Features
 
 - **Paginated** — long lists use Next/Previous page buttons
-- **Real-time** — placing or removing a treasure updates the list immediately
-- **Teleport** — click a treasure entry to teleport directly to it (requires `advancedhunt.admin.teleport`)
+- **Current snapshot** — the menu reflects treasure data when it is opened
+- **Left-click teleport** — jump directly to a treasure (requires `advancedhunt.admin.teleport`)
+- **Right-click finder view** — open the "Who Found" menu (requires `advancedhunt.admin.view_finders`)
+- **Shift-left rewards** — open the treasure rewards menu from the list (requires `advancedhunt.admin.rewards`)
 
 ---
 

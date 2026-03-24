@@ -9,12 +9,11 @@
 ## 🎮 Opening the Leaderboard
 
 ```
-/ah leaderboard [collection]
+/ah leaderboard <collection>
 ```
 Permission: `advancedhunt.leaderboard` (default: true for all players)
 
-- Without `[collection]`: shows all collections to choose from
-- With `[collection]`: opens that collection's leaderboard directly
+The collection argument is required in the current command handler.
 
 ---
 
@@ -38,27 +37,29 @@ leaderboard:
 Use these placeholders in scoreboards, holograms, or signs:
 
 ```
-%advancedhunt_player_name_1_<collection>%    → Name of #1 player
-%advancedhunt_player_found_1_<collection>%   → Found count of #1 player
-%advancedhunt_player_name_2_<collection>%    → Name of #2 player
-%advancedhunt_rank_<collection>%             → Current player's rank
+%advancedhunt_leaderboard_name_<collection>_<rank>%   → Name of the player at that rank
+%advancedhunt_leaderboard_score_<collection>_<rank>%  → Score at that rank
+%advancedhunt_top_player_<collection>_<rank>%         → Alias for leaderboard_name
+%advancedhunt_top_score_<collection>_<rank>%          → Alias for leaderboard_score
 ```
 
-Replace `<collection>` with your exact collection name.
+Replace `<collection>` with your exact collection name or collection UUID.  
+Replace `<rank>` with `1`, `2`, `3`, etc.
 
 ### Example Scoreboard Lines
 ```
 &6Top Hunters - Easter
-&f1. %advancedhunt_player_name_1_easter% &7- %advancedhunt_player_found_1_easter%
-&f2. %advancedhunt_player_name_2_easter% &7- %advancedhunt_player_found_2_easter%
-&f3. %advancedhunt_player_name_3_easter% &7- %advancedhunt_player_found_3_easter%
-&eYour rank: &f#%advancedhunt_rank_easter%
+&f1. %advancedhunt_leaderboard_name_easter_1% &7- %advancedhunt_leaderboard_score_easter_1%
+&f2. %advancedhunt_leaderboard_name_easter_2% &7- %advancedhunt_leaderboard_score_easter_2%
+&f3. %advancedhunt_top_player_easter_3% &7- %advancedhunt_top_score_easter_3%
 ```
+
+> ℹ️ The current PlaceholderAPI expansion does **not** provide a dedicated personal rank placeholder.
 
 ---
 
 ## 💡 Tips
 
 - Lower `cache-refresh-interval` (e.g. to `60`) for near-real-time scoreboards
-- The leaderboard resets automatically when you use `/ah reset all <collection>`
+- The leaderboard reflects reset progress after commands like `/ah reset collection <collection>` or `/ah reset all`
 - Each collection has a completely independent leaderboard

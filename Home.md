@@ -29,7 +29,7 @@ Players explore the world, collect hidden treasures, earn rewards, and compete o
 2. Restart the server
 3. Create your first collection: `/ah collection create <name>`
 4. Enter place mode: `/ah place <name>`
-5. Right-click any block to mark it as a treasure
+5. Place blocks while in place mode to create treasures for that collection
 6. Exit place mode and configure rewards: `/ah rewards` (while looking at a treasure)
 7. Let players explore and find treasures!
 
@@ -46,7 +46,7 @@ Players explore the world, collect hidden treasures, earn rewards, and compete o
 - ✨ Configurable particle effects per treasure state
 - 🔊 Fully configurable sounds for every action
 - 🎆 Fireworks on treasure find
-- 🌍 Multi-language support (EN, DE, FR, VN, BN, ZH)
+- 🌍 Multi-language support (EN, DE, BN, VI)
 - 💾 MySQL, SQLite, YAML storage
 - 🔌 PlaceholderAPI integration
 - 🎨 Hex color support in messages
@@ -58,9 +58,9 @@ Players explore the world, collect hidden treasures, earn rewards, and compete o
 
 | Minecraft Version | Support |
 |---|---|
-| 1.14.4 – 1.21.x | ✅ Full support |
-| 1.13 – 1.14.3 | ⚠️ Partial (water protection unavailable) |
-| 1.9.4 – 1.12.2 | ℹ️ Legacy, limited functionality |
+| 1.13.x – 1.21.x | ✅ Supported via version-specific platform modules |
+| 1.9.4 – 1.12.2 | ℹ️ Legacy support |
+| 1.8.8 | ℹ️ Legacy support |
 
 ---
 
@@ -70,10 +70,8 @@ Players explore the world, collect hidden treasures, earn rewards, and compete o
 |---|---|
 | `en` | English (default) |
 | `de` | German |
-| `fr` | French |
-| `vn` | Vietnamese |
 | `bn` | Bangla |
-| `zh` | Simplified Chinese |
+| `vi` | Vietnamese |
 
 ---
 
@@ -87,16 +85,16 @@ Players explore the world, collect hidden treasures, earn rewards, and compete o
 
 ### Collections & Features
 - [📦 Collections](Collections) — Create and manage collections
-- [⏰ Requirements](requirements) — Time-based conditions
-- [🎁 Rewards](rewards) — Reward command system
-- [🔃 Reset](reset) — Manual & scheduled resets
+- [⏰ Requirements](Requirements) — Time-based conditions
+- [🎁 Rewards](Rewards) — Reward command system
+- [🔃 Reset](Reset) — Manual & scheduled resets
 
 ### Menus
 - [📋 Menu Overview](Menu-Overview) — All GUI menus
-- [📊 Progress](progress) — Progress tracking menu
-- [💡 Hints](hint) — Hint system & minigames
-- [🏆 Leaderboard](leaderboard) — Leaderboard menu
-- [📝 Item List](list) — Placed treasure list
+- [📊 Progress](Progress) — Progress tracking menu
+- [💡 Hint System](Hint) — Hint system & minigames
+- [🏆 Leaderboard](Leaderboard) — Leaderboard menu
+- [📝 Item List](List) — Placed treasure list
 
 ---
 

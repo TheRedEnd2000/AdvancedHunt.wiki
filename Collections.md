@@ -2,7 +2,7 @@
 
 > Collections are independent treasure hunt groups, each with their own settings, requirements, rewards, and leaderboard.
 
-[🏠 Home](Home) | [⏰ Requirements](requirements) | [🎁 Rewards](rewards)
+[🏠 Home](Home) | [⏰ Requirements](Requirements) | [🎁 Rewards](Rewards)
 
 ---
 
@@ -37,13 +37,19 @@ Creates a new empty collection. The name will be used as the identifier everywhe
 ```
 /ah collection delete <name>
 ```
-⚠️ This deletes the collection **and all associated player progress data**. This cannot be undone.
+⚠️ This deletes the collection and its placed treasures. This cannot be undone.
 
 ### Edit (GUI)
 ```
 /ah collection edit <name>
 ```
 Opens the collection editor GUI where you can configure all settings.
+
+### Open Editor Overview
+```
+/ah collection
+```
+Opens the collection overview menu without selecting a collection first.
 
 ### Info
 ```
@@ -59,13 +65,15 @@ Opened with `/ah collection edit <name>`. You can configure:
 
 | Setting | Description |
 |---|---|
-| **Display Name** | The name shown to players in menus (supports color codes & hex) |
-| **Icon** | The item shown in menus to represent this collection |
-| **Enabled/Disabled** | Toggle without deleting the collection |
-| **Requirements** | Time-based conditions for when the collection is active — see [Requirements](requirements) |
-| **Reward Type** | Per-player (each finder gets rewards) or Global (fires once when anyone finds it) |
-| **Single-Player-Find** | If enabled, each individual treasure can only be collected by one player |
-| **Reset Schedule** | Automatic reset: daily, weekly, or on a specific date — see [Reset](reset) |
+| **Rename** | Change the collection name |
+| **Enabled/Disabled** | Toggle the collection on or off |
+| **Single-Player-Find** | Decide whether a treasure can only be claimed by one player |
+| **Completion Rewards** | Rewards granted when a player completes the collection |
+| **ACT Rules** | Availability rules built from date range, duration, and cron schedule — see [Requirements](Requirements) |
+| **Progress Reset Cron** | Automatic progress reset schedule stored as a cron expression — see [Reset](Reset) |
+| **Default Treasure Reward Preset** | Apply a default reward preset to new treasures in the collection |
+| **Override Treasure Rewards** | Bulk-apply a treasure reward preset to existing treasures |
+| **Hide When Not Available** | Hide treasures when the collection is disabled or unavailable |
 
 ---
 
@@ -86,11 +94,12 @@ While in place mode:
 
 Collections can be toggled on/off without deleting them.
 
-- **Disabled** = treasures become **invisible to all players** (client-side hidden)
-- Admins with `advancedhunt.treasure.bypass` can still see them
-- Use `/ah bypass` to toggle admin visibility for testing
+- **Disabled** stops the collection from being available
+- Client-side hiding is controlled by **Hide When Not Available**
+- Admins with `advancedhunt.treasure.bypass` can still see hidden treasures after using `/ah bypass on`
+- Use `/ah bypass on` while testing, then `/ah bypass off` to restore normal visibility
 
-This is ideal for seasonal events that should only appear during certain dates — use [Requirements](requirements) to automate this.
+This is ideal for seasonal events that should only appear during certain dates — use [Requirements](Requirements) to automate this.
 
 ---
 

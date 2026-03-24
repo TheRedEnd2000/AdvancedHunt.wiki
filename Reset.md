@@ -9,7 +9,10 @@
 ## 🛠️ Manual Reset Command
 
 ```
-/ah reset <player|all> <collection|all>
+/ah reset all
+/ah reset collection <collection>
+/ah reset player <player>
+/ah reset player <player> <collection>
 ```
 Permission: `advancedhunt.admin.reset`
 
@@ -17,41 +20,40 @@ Permission: `advancedhunt.admin.reset`
 
 | Command | Effect |
 |---|---|
-| `/ah reset all all` | Wipe all progress for all players in all collections |
-| `/ah reset Steve easter` | Reset Steve's progress in the `easter` collection |
-| `/ah reset all christmas` | Reset all players' progress in the `christmas` collection |
-| `/ah reset Steve all` | Reset Steve's progress in all collections |
+| `/ah reset all` | Wipe all progress for all players in all collections |
+| `/ah reset collection easter` | Reset the `easter` collection for everyone |
+| `/ah reset player Steve` | Reset Steve across every collection |
+| `/ah reset player Steve easter` | Reset Steve only in the `easter` collection |
 
 ---
 
 ## ⏰ Scheduled / Auto Reset
 
-Configured per-collection in the **Collection Editor GUI**:
+Configured per collection in **Collection Settings**:
 ```
 /ah collection edit <collection-name>
 ```
 
-| Schedule Option | Description |
-|---|---|
-| **Daily** | Resets every day at midnight (server time) |
-| **Weekly** | Resets on a specific weekday |
-| **On a specific date** | Resets once on a set date |
+The current plugin stores scheduled resets as a **Progress Reset Cron** value.  
+That means resets are driven by a Quartz cron expression rather than a fixed daily/weekly/date-only dropdown.
 
-> ⚠️ The server must be **online** at the scheduled reset time for it to trigger.
+You can inspect the next scheduled reset with:
+```
+/ah collection info <collection-name>
+```
 
 ---
 
 ## 🔄 What Happens After a Reset
 
-- All player found-counts go back to **0**
-- Every treasure becomes **collectable again** for all players
-- The leaderboard cache refreshes on the next interval
-- Reward history is cleared — global rewards can fire again
+- The targeted player progress records are removed for the scope you reset
+- Players in that scope see those treasures as unfound again
+- Collection info will report the next scheduled reset when one is configured
 
 ---
 
 ## 💡 Tips
 
-- Use **scheduled resets** for recurring events (e.g. monthly treasure hunt)
-- Always test with `/ah reset <yourself> <collection>` before doing a full server reset
-- Combine with [Requirements](requirements) for fully automated seasonal events that reset themselves
+- Use **scheduled resets** for recurring events and seasonal reruns
+- Test with `/ah reset player <yourself> <collection>` before doing a full server reset
+- Combine with [Requirements](Requirements) for fully automated seasonal events that reset themselves
