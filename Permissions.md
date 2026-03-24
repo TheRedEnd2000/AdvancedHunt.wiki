@@ -37,7 +37,7 @@ These default to **op only**.
 | `advancedhunt.admin.rewards` | Configure treasure rewards |
 | `advancedhunt.admin.teleport` | Teleport to treasures from the list menu |
 | `advancedhunt.admin.view_finders` | See which players found each treasure |
-| `advancedhunt.collection.info` | View collection UUID and info |
+| `advancedhunt.admin.collection.info` | View collection UUID and info |
 | `advancedhunt.admin.list` | List all placed treasures (for 4.0.3 if you version if below it use advancedhunt.list) |
 | `advancedhunt.treasure.bypass` | See disabled/inactive collections |
 
@@ -51,8 +51,8 @@ These default to **op only**.
 | View leaderboard | `advancedhunt.leaderboard` | ✅ true |
 | View progress | `advancedhunt.progress` | ✅ true |
 | Use hints | `advancedhunt.hint` | ✅ true |
-| List treasures | `advancedhunt.list` | 🔒 op |
-| View collection info | `advancedhunt.collection.info` | 🔒 op |
+| List treasures | `advancedhunt.admin.list` | 🔒 op |
+| View collection info | `advancedhunt.admin.collection.info` | 🔒 op |
 | Place treasures | `advancedhunt.admin.place` | 🔒 op |
 | Place items menu | `advancedhunt.admin.place_items` | 🔒 op |
 | Show holograms | `advancedhunt.admin.show` | 🔒 op |
