@@ -79,6 +79,7 @@ Players explore the world, collect hidden treasures, earn rewards, and compete o
 
 ### Core
 - [⚙️ Configuration](Configuration) — Full config.yml reference
+- [💾 Storage and Migration](Storage-Migration) — Storage backends and migration workflow
 - [📜 Commands](Commands) — All player & admin commands
 - [🔑 Permissions](Permissions) — All permission nodes
 - [🔄 Placeholders](Placeholders) — PlaceholderAPI integration
@@ -88,6 +89,7 @@ Players explore the world, collect hidden treasures, earn rewards, and compete o
 - [⏰ Requirements](Requirements) — Time-based conditions
 - [🎁 Rewards](Rewards) — Reward command system
 - [🔃 Reset](Reset) — Manual & scheduled resets
+- [🧱 Place Items](Place-Items) — Reusable treasure block presets
 
 ### Menus
 - [📋 Menu Overview](Menu-Overview) — All GUI menus

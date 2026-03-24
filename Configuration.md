@@ -242,6 +242,8 @@ migration:
 | `storage.type` | `SQLITE`, `MYSQL`, `YAML` | `SQLITE` |
 | `storage.mysql.*` | host, port, db, user, pass | — |
 
+See [Storage and Migration](Storage-Migration) for backend selection, YAML file layout, and `/ah migrate` behavior.
+
 ### Language
 | Key | Options |
 |---|---|
@@ -252,6 +254,13 @@ migration:
 |---|---|
 | `command.name` | Primary command + aliases, separated by `\|`. First = primary. Needs restart. |
 | `command.brigadier-integration` | Native Minecraft command tab-complete. Disable if issues occur. |
+
+### Migration
+| Key | Description |
+|---|---|
+| `migration.target.*` | Temporary target connection used only by `/ah migrate mysql` |
+
+See [Storage and Migration](Storage-Migration) for migration flags, safety checks, and backend switching behavior.
 
 ### Particles
 Each of `not-found`, `found-by-player`, `found-by-others` supports:  

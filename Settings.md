@@ -1,8 +1,8 @@
 # 🔧 Settings
 
-> General plugin settings — sounds, fireworks, particles, and place items.
+> General plugin settings — sounds, fireworks, particles, and updater behavior.
 
-[🏠 Home](Home) | [⚙️ Configuration](Configuration)
+[🏠 Home](Home) | [⚙️ Configuration](Configuration) | [🧱 Place Items](Place-Items)
 
 ---
 
@@ -92,16 +92,14 @@ particle-settings:
 
 ## 🧱 Place Items
 
-Custom treasure block types are managed via:
-```
-/ah placeitems
-```
-Permission: `advancedhunt.admin.place_items`
+Place Items now have their own guide: [🧱 Place Items](Place-Items)
 
-- Save any block or item as a treasure type preset
-- Includes support for **custom player heads**
-- Great for themed hunts (Easter eggs, Christmas presents, Halloween items)
-- A **PlayerHead Icon Editor** tool is available in the plugin repository under `Tools/PlayerHeadIcon_Editor`
+That page covers:
+
+- Group management
+- Preset creation and deletion
+- Custom heads and ItemsAdder support
+- How place item storage works
 
 ---
 

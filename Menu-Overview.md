@@ -40,7 +40,7 @@ Shows the top players ranked by found count for each collection. Paginated for l
 Add, edit, and remove reward commands for individual treasures. Set rarities and create presets. See [Rewards](Rewards).
 
 ### Place Items Menu
-Save and manage custom block types as treasure presets. Includes support for custom player heads. Useful for themed hunts (Easter eggs, Christmas presents, etc.).
+Save and manage custom block types as treasure presets. Includes support for custom player heads and ItemsAdder content. Useful for themed hunts (Easter eggs, Christmas presents, etc.). See [Place Items](Place-Items).
 
 ### Item List Menu
 View placed treasures for a collection with coordinates. Left-click to teleport, right-click to see who found it, and shift-left to edit rewards. See [Item List](List).
