@@ -38,7 +38,7 @@ These default to **op only**.
 | `advancedhunt.admin.teleport` | Teleport to treasures from the list menu |
 | `advancedhunt.admin.view_finders` | See which players found each treasure |
 | `advancedhunt.collection.info` | View collection UUID and info |
-| `advancedhunt.list` | List all placed treasures |
+| `advancedhunt.admin.list` | List all placed treasures (for 4.0.3 if you version if below it use advancedhunt.list) |
 | `advancedhunt.treasure.bypass` | See disabled/inactive collections |
 
 ---
